@@ -1,21 +1,21 @@
 {
- "run": "2026-11-28",
+ "run": "2026-11-29",
  "sources": {
   "Barbican": 15,
   "Design Museum": 7,
-  "Wellcome Collection": 10,
+  "Wellcome Collection": 8,
   "Photographers' Gallery": 6,
   "Somerset House": 3,
-  "V&A": 16,
+  "V&A": 14,
   "ICA": 6,
   "Rich Mix": 4,
   "Whitechapel Gallery": 7,
   "Conway Hall": 7,
   "Gresham College": 20,
   "Bishopsgate Institute": 21,
-  "How To Academy": 42,
+  "How To Academy": 41,
   "Luma": 20,
-  "Meetup": 78,
-  "Eventbrite": "0 (kept 75)"
+  "Meetup": 76,
+  "Eventbrite": "0 (kept 69)"
  }
 }
