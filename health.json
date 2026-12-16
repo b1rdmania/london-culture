@@ -1,5 +1,5 @@
 {
- "run": "2026-12-15",
+ "run": "2026-12-16",
  "sources": {
   "Barbican": 15,
   "Design Museum": 3,
@@ -8,14 +8,14 @@
   "Somerset House": 3,
   "V&A": 6,
   "ICA": 1,
-  "Rich Mix": 3,
+  "Rich Mix": 2,
   "Whitechapel Gallery": 6,
   "Conway Hall": 31,
   "Gresham College": 20,
-  "Bishopsgate Institute": 16,
+  "Bishopsgate Institute": 14,
   "How To Academy": 42,
   "Luma": 20,
-  "Meetup": 74,
-  "Eventbrite": "0 (kept 67)"
+  "Meetup": 72,
+  "Eventbrite": "0 (kept 64)"
  }
 }
