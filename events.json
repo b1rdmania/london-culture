@@ -2,270 +2,6 @@
  {
   "title": "Make It: Christmas Clay Creations",
   "venue": "V&A",
-  "url": "https://www.vam.ac.uk/event/9a0Q5kX03r/make-it-ceramics-dec-2026",
-  "source": "V&A",
-  "start_date": "2026-12-19",
-  "end_date": null,
-  "time": "",
-  "description": "",
-  "category": "Workshop",
-  "lens": "Workshops",
-  "is_free": false,
-  "area": "V&A South Kensington",
-  "first_seen": "2026-12-12",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "",
-  "image": "",
-  "_run": "2026-12-19"
- },
- {
-  "title": "Play Saturdays (Sept-Dec 2026)",
-  "venue": "V&A",
-  "url": "https://www.vam.ac.uk/event/7RD9X6lEyB/play-saturdays-sept-dec-2026",
-  "source": "V&A",
-  "start_date": "2026-12-19",
-  "end_date": null,
-  "time": "",
-  "description": "",
-  "category": "Drop-In",
-  "lens": "Other",
-  "is_free": false,
-  "area": "Young V&A",
-  "first_seen": "2026-09-20",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "",
-  "image": "",
-  "_run": "2026-12-19"
- },
- {
-  "title": "Swing Live! - Christmas Ball",
-  "venue": "Bishopsgate Institute",
-  "url": "https://www.bishopsgate.org.uk/whats-on/activity/swing-live-christmas-ball",
-  "source": "Bishopsgate Institute",
-  "start_date": "2026-12-19",
-  "end_date": null,
-  "time": "",
-  "description": "",
-  "category": "Social",
-  "lens": "Social",
-  "is_free": false,
-  "area": "Liverpool Street",
-  "first_seen": "2026-11-18",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "",
-  "image": "",
-  "_run": "2026-12-19"
- },
- {
-  "title": "Soul Food: Community Supper Club",
-  "venue": "St Cuthbert's Church, West Hampstead",
-  "url": "https://www.eventbrite.com/e/soul-food-community-supper-club-tickets-2006112968893",
-  "source": "Eventbrite",
-  "start_date": "2026-12-19",
-  "end_date": null,
-  "time": "18:00",
-  "description": "Join Mahalia for a joyful Caribbean supper, sharing delicious food, culture and good company. Everyone welcome!",
-  "category": "Food & Drink",
-  "lens": "Social",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-09",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "NW2 3TN",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199396732%2F3023171799921%2F1%2Foriginal.20261208-095238?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f49e2fbf6840199766c1b7c59c6ec182",
-  "_run": "2026-12-09"
- },
- {
-  "title": "Let's Discuss\u2026 Can people change?",
-  "venue": "The Mad Hatter Hotel, Southwark",
-  "url": "https://www.meetup.com/the_examined_life/events/317735281/",
-  "source": "Meetup",
-  "start_date": "2026-12-19",
-  "end_date": null,
-  "time": "1pm",
-  "description": "New Year's is coming, and many people will resolve to improve themselves, whether by becoming a better person or by changing one part of who they are. Yet most of these attempts, if not all, end in failure. Perhaps we ca",
-  "category": "Tech",
-  "lens": "Tech",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-08",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "SE1",
-  "image": "",
-  "_run": "2026-12-19"
- },
- {
-  "title": "MACS Goes To\u2026 The 90\u2019s: Art and Fashion at Tate Britain \ud83d\udcfc",
-  "venue": "Tate Britain",
-  "url": "https://www.meetup.com/macs-museum-art-culture-socials/events/317340687/",
-  "source": "Meetup",
-  "start_date": "2026-12-19",
-  "end_date": null,
-  "time": "2:30pm",
-  "description": "**\u2728Join MACS at The 90\u2019s: Art and Fashion exhibition at Tate Britain on SATURDAY 19 DECEMBER! \u2728** Explore a decade characterised by its bold creativity and rebellious spirit! Curated by fashion industry game changer Edwa",
-  "category": "Art & Design",
-  "lens": "Talks",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-03",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "",
-  "image": "",
-  "_run": "2026-12-19"
- },
- {
-  "title": "Practical Philosophy Club (PPC) - London \ud83c\uddec\ud83c\udde7 25 RSVPd so far - few spaces left!",
-  "venue": "In or around Holborn",
-  "url": "https://www.meetup.com/practical-philosophy-club-london-uk/events/317762349/",
-  "source": "Meetup",
-  "start_date": "2026-12-19",
-  "end_date": null,
-  "time": "2pm",
-  "description": "RSVP here: https://app.practicalphilosophy.club/chapters/818f58e5-8fb9-4275-9c71-36523ee30220 Last week: 20ppl attended Upcoming week: 25ppl currently RSVPd. \ud83d\uddc2\ufe0f **CONTENTS (mandatory reading)** Policies incl. RSVP, atten",
-  "category": "Politics & Ideas",
-  "lens": "Politics & Ideas",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-12",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "",
-  "image": "",
-  "_run": "2026-12-19"
- },
- {
-  "title": "The Girl's Apartment: Friendsmas",
-  "venue": "LND Studio - Content & Podcast Studio",
-  "url": "https://luma.com/nty1x3qy",
-  "source": "Luma",
-  "start_date": "2026-12-19",
-  "end_date": "2026-12-19",
-  "time": "3:45pm",
-  "description": "",
-  "category": "Tech",
-  "lens": "Tech",
-  "is_free": true,
-  "area": "London",
-  "first_seen": "2026-12-16",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "",
-  "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/4a/e16ce5ef-112e-47c7-9700-aa6106a0fcc8.png",
-  "_run": "2026-12-19"
- },
- {
-  "title": "Unapologetically Childfree @ Mercato Metropolitano, London, UK",
-  "venue": "Mercato Metropolitano",
-  "url": "https://www.meetup.com/unapologeticallychildfree/events/312084807/",
-  "source": "Meetup",
-  "start_date": "2026-12-19",
-  "end_date": null,
-  "time": "3pm",
-  "description": "\ud83c\udf89 **Hey London & Southern England Childfree Friends!** \ud83c\uddec\ud83c\udde7 \ud83d\udcc5 **Date:** last Saturday of the Month \ud83d\udd56 **Time:** 15h/3 PM - Whenever \ud83d\udccd **Location:** Mercato Metropolitano, 42 Newington Causeway, SE1 6DR I'm so excited to ann",
-  "category": "Tech",
-  "lens": "Tech",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-08",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "SE1",
-  "image": "",
-  "_run": "2026-12-19"
- },
- {
-  "title": "Free AI Workshops",
-  "venue": "Southbank Centre",
-  "url": "https://www.meetup.com/london-stock-market-analysis/events/317809369/",
-  "source": "Meetup",
-  "start_date": "2026-12-19",
-  "end_date": null,
-  "time": "6pm",
-  "description": "## **Free Every Saturday, Let's build something useful.** The events are listed for 3 hours to allow anyone to join or leave at their will. Check the event agenda or register on https://any.company/workshop/ You don't ne",
-  "category": "Tech",
-  "lens": "Tech",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-17",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "",
-  "image": "",
-  "_run": "2026-12-19"
- },
- {
-  "title": "Make New Friends At A Bookshop",
-  "venue": "Hilton Doubletree Holborn",
-  "url": "https://www.meetup.com/science-and-philosophy-book-club/events/317523353/",
-  "source": "Meetup",
-  "start_date": "2026-12-19",
-  "end_date": null,
-  "time": "6pm",
-  "description": "Do you want to meet new people in a relaxing chill atmosphere surrounded by new books? Do you dislike loud and smelly places like pubs and clubs? This is the event for you. Science and Philosophy Book Club is creating a ",
-  "category": "Politics & Ideas",
-  "lens": "Politics & Ideas",
-  "is_free": false,
-  "area": "WC1B 4BH London",
-  "first_seen": "2026-12-03",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "WC1B",
-  "image": "",
-  "_run": "2026-12-19"
- },
- {
-  "title": "Dinner and Tech chat at Seven Dials",
-  "venue": "Seven Dials Market",
-  "url": "https://www.meetup.com/the-london-tech-table/events/317882706/",
-  "source": "Meetup",
-  "start_date": "2026-12-19",
-  "end_date": null,
-  "time": "7pm",
-  "description": "Lets come together and talk about AI, tech, jobs, Layoffs, interviews and startup Ideas",
-  "category": "Tech",
-  "lens": "Tech",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-19",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "WC2H",
-  "image": "",
-  "_run": "2026-12-19"
- },
- {
-  "title": "Make It: Christmas Clay Creations",
-  "venue": "V&A",
   "url": "https://www.vam.ac.uk/event/gpk7DmGQa4/make-it-ceramics-dec-2026",
   "source": "V&A",
   "start_date": "2026-12-20",
@@ -283,29 +19,29 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
-  "title": "Yele Oota: A Karnataka Banana Leaf Brunch With Chef Rajshri at Bulbul",
-  "venue": "Bulbul London",
-  "url": "https://www.eventbrite.com/e/yele-oota-a-karnataka-banana-leaf-brunch-with-chef-rajshri-at-bulbul-tickets-2005978814634",
-  "source": "Eventbrite",
+  "title": "Longevity London: End-of-Year Social",
+  "venue": "Notting Hill Coffee Project",
+  "url": "https://luma.com/age-5vi2",
+  "source": "Luma",
   "start_date": "2026-12-20",
-  "end_date": null,
-  "time": "12:30",
-  "description": "Chef Rajshri of Supper Club Mumbai joins Bulbul's team of chefs for an afternoon dedicated to the Yele Oota with live music.",
-  "category": "Food & Drink",
-  "lens": "Other",
-  "is_free": false,
+  "end_date": "2026-12-20",
+  "time": "12pm",
+  "description": "",
+  "category": "Social",
+  "lens": "Social",
+  "is_free": true,
   "area": "London",
-  "first_seen": "2026-12-09",
+  "first_seen": "2026-12-20",
   "score": null,
   "why": "",
   "mixed": false,
   "tag": "",
-  "postcode": "EC4Y 0DD",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199211687%2F3022992195429%2F1%2Foriginal.20261204-175327?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.568&s=9ecd0780bf9ce78d51fe1061c524d5f1",
-  "_run": "2026-12-09"
+  "postcode": "",
+  "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/api-uploads/4j/3f382237-716a-4473-a377-37894336f186.jpg",
+  "_run": "2026-12-20"
  },
  {
   "title": "\u270f\ufe0f Free Sketch & Social",
@@ -327,7 +63,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "self remembering",
@@ -349,7 +85,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "From Scratch London",
@@ -371,73 +107,7 @@
   "tag": "",
   "postcode": "",
   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/ww/b4860757-62df-4def-b308-080b0851ce68.png",
-  "_run": "2026-12-19"
- },
- {
-  "title": "Swedenborg Film Festival 2026: Screening at the Barbican*",
-  "venue": "Barbican Cinema 1",
-  "url": "https://www.eventbrite.co.uk/e/swedenborg-film-festival-2026-screening-at-the-barbican-tickets-2005629409554",
-  "source": "Eventbrite",
-  "start_date": "2026-12-21",
-  "end_date": null,
-  "time": "13:00",
-  "description": "Please join us for part of the SFF2026 programme, held at the Barbican*.",
-  "category": "Politics & Ideas",
-  "lens": "Politics & Ideas",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-09",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "EC2Y 8DS",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198905101%2F152647206728%2F1%2Foriginal.20261130-112120?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=04bb2b7f46065d7ff587fdf07790fff0",
-  "_run": "2026-12-09"
- },
- {
-  "title": "Networking Event: Female Founders, Co-Founders & Startup Entrepreneurs",
-  "venue": "The Hippodrome Casino London",
-  "url": "https://www.eventbrite.co.uk/e/networking-event-female-founders-co-founders-startup-entrepreneurs-tickets-2006163025614",
-  "source": "Eventbrite",
-  "start_date": "2026-12-21",
-  "end_date": null,
-  "time": "18:30",
-  "description": "Meet and mingle with badass female founders and startup queens ready to share stories and spark new ideas.",
-  "category": "Tech",
-  "lens": "Tech",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-09",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "WC2H 7JH",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199431674%2F2828540380631%2F1%2Foriginal.20261208-194352?crop=focalpoint&fit=crop&w=410&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=d5ddf72502cc3e1da5ada38011c08952",
-  "_run": "2026-12-09"
- },
- {
-  "title": "Sylvan short debates: topics to be selected by the audience on the night!",
-  "venue": "Ye Olde Cock Tavern",
-  "url": "https://www.eventbrite.com/e/sylvan-short-debates-topics-to-be-selected-by-the-audience-on-the-night-tickets-2003266869132",
-  "source": "Eventbrite",
-  "start_date": "2026-12-21",
-  "end_date": null,
-  "time": "19:00",
-  "description": "The Sylvans rapid debate session will cover two shorter topics. We will take a vote at the beginning of the evening on which two to debate.",
-  "category": "Politics & Ideas",
-  "lens": "Politics & Ideas",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-09",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "EC4Y 1AA",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195563240%2F3017364664545%2F1%2Foriginal.20261011-210103?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=2cd445b4ee396b4ba797f4d4c3d04868",
-  "_run": "2026-12-09"
+  "_run": "2026-12-20"
  },
  {
   "title": "Paper Club #9: A Year in World Models for Robotics",
@@ -459,7 +129,29 @@
   "tag": "",
   "postcode": "",
   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/ls/15e63724-4f1e-4843-b1aa-8aa2582a05ad.png",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
+ },
+ {
+  "title": "ESG Network Christmas Networking Party in St James",
+  "venue": "Davy's at St James'",
+  "url": "https://www.meetup.com/london-esg-network/events/317874008/",
+  "source": "Meetup",
+  "start_date": "2026-12-21",
+  "end_date": null,
+  "time": "6pm",
+  "description": "IMPORTANT: PLEASE BOOK YOUR TICKET USING THE EVENTBRITE LINK: https://www.eventbrite.co.uk/e/esg-network-christmas-networking-party-in-st-james-tickets-2006709043769 Christmas 2026 - one big joint networking party This y",
+  "category": "Tech",
+  "lens": "Tech",
+  "is_free": false,
+  "area": "London",
+  "first_seen": "2026-12-20",
+  "score": null,
+  "why": "",
+  "mixed": false,
+  "tag": "",
+  "postcode": "SW1Y",
+  "image": "",
+  "_run": "2026-12-20"
  },
  {
   "title": "Mystic Chats: Past Xmas Spirits, Solstice & Reiki Healing From Nazareth",
@@ -481,7 +173,7 @@
   "tag": "",
   "postcode": "N1",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Women on the RISE - Kings Cross Networking",
@@ -503,7 +195,7 @@
   "tag": "",
   "postcode": "NW1",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Cigars, Business & Conversation",
@@ -525,7 +217,7 @@
   "tag": "",
   "postcode": "SW1A",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "build night #4",
@@ -547,7 +239,7 @@
   "tag": "",
   "postcode": "",
   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/api-uploads/f4/c30d1e9d-417a-485a-91c5-bbce3acdea7e.png",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Christmas Hackathon: Build a game with Codex",
@@ -569,7 +261,29 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
+ },
+ {
+  "title": "A Note on Berkeley as Precursor of Mach and Einstein",
+  "venue": "Barbican Centre",
+  "url": "https://www.meetup.com/popper-deutsch-reading-group/events/317887842/",
+  "source": "Meetup",
+  "start_date": "2026-12-22",
+  "end_date": null,
+  "time": "7pm",
+  "description": "This week we'll discuss *A Note on Berkeley as Precursor of Mach and Einstein*, an essay by Karl Popper in which he traces the origins of modern positivism and instrumentalism to Berkeley\u2019s critique of Newtonian physics,",
+  "category": "Tech",
+  "lens": "Tech",
+  "is_free": false,
+  "area": "London",
+  "first_seen": "2026-12-20",
+  "score": null,
+  "why": "",
+  "mixed": false,
+  "tag": "",
+  "postcode": "EC2Y",
+  "image": "",
+  "_run": "2026-12-20"
  },
  {
   "title": "Brain Worms 128 / Watchmen by Alan Moore & Dave Gibbons",
@@ -591,7 +305,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "CBSN December Social | UK\u2013China Networking in Dalston",
@@ -613,7 +327,7 @@
   "tag": "",
   "postcode": "N1",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Art Club",
@@ -635,29 +349,29 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
-  "title": "Carol Singing in Trafalgar Square",
-  "venue": "Trafalgar Square",
-  "url": "https://www.eventbrite.co.uk/e/carol-singing-in-trafalgar-square-tickets-1982352328177",
-  "source": "Eventbrite",
+  "title": "Law, Property | Digital Transformation | Business Networking in London, Holborn",
+  "venue": "Sycamore",
+  "url": "https://www.meetup.com/london-entrepreneur-startup-network-tech-business-ecommerce/events/317803272/",
+  "source": "Meetup",
   "start_date": "2026-12-24",
   "end_date": null,
-  "time": "19:00",
-  "description": "\u3164",
-  "category": "Seasonal & Holiday",
-  "lens": "Other",
+  "time": "6:30pm",
+  "description": "**Looking for a business networking event in London for property lawyers, solicitors, landlords, investors, developers and property professionals interested in digital transformation and AI for business?** Join us in the",
+  "category": "Tech",
+  "lens": "Tech",
   "is_free": false,
   "area": "London",
-  "first_seen": "2026-12-09",
+  "first_seen": "2026-12-20",
   "score": null,
   "why": "",
   "mixed": false,
   "tag": "",
-  "postcode": "WC2N 5DS",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1172771289%2F271549533300%2F1%2Foriginal.20251211-154653?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=442a741692b1cb7680ee7be81994449a",
-  "_run": "2026-12-09"
+  "postcode": "WC2B",
+  "image": "",
+  "_run": "2026-12-20"
  },
  {
   "title": "Life Drawing in Soho on Thursday",
@@ -679,7 +393,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Practical Philosophy Club (PPC) - London \ud83c\uddec\ud83c\udde7",
@@ -689,7 +403,7 @@
   "start_date": "2026-12-26",
   "end_date": null,
   "time": "2pm",
-  "description": "RSVP here: https://app.practicalphilosophy.club/chapters/818f58e5-8fb9-4275-9c71-36523ee30220 \ud83d\uddc2\ufe0f **CONTENTS** * Policies incl. RSVP, attendance, no-show & late policy removals. (Mandatory reading - see end) * What is Pra",
+  "description": "RSVP here: https://app.practicalphilosophy.club/chapters/818f58e5-8fb9-4275-9c71-36523ee30220 Last week we had 19 people attend. Currently 9 people have RSVPd for 26/12. \ud83d\uddc2\ufe0f **CONTENTS** * Policies incl. RSVP, attendance,",
   "category": "Politics & Ideas",
   "lens": "Politics & Ideas",
   "is_free": false,
@@ -701,7 +415,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Hampstead Heath Spiritual Gathering & Walk",
@@ -723,29 +437,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
- },
- {
-  "title": "Hisense Football Debate: Join the Conversation with Football Legends",
-  "venue": "The Barley Mow",
-  "url": "https://www.eventbrite.com/e/hisense-football-debate-join-the-conversation-with-football-legends-tickets-2005514737567",
-  "source": "Eventbrite",
-  "start_date": "2026-12-27",
-  "end_date": null,
-  "time": "16:00",
-  "description": "Are you a football fan based in London?\n\nWe're inviting passionate football fans to join an exclusive Hisense football debate event this Sa",
-  "category": "Politics & Ideas",
-  "lens": "Politics & Ideas",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-11-30",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "SW1P 2EE",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198757675%2F3022381835610%2F1%2Foriginal.20261126-203104?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.494&fp-y=0.234&s=6134d13f44b7deb2280551d882df5745",
-  "_run": "2026-12-09"
+  "_run": "2026-12-20"
  },
  {
   "title": "Zen Social at the National Gallery + Bar! \ud83c\udf89",
@@ -767,7 +459,7 @@
   "tag": "",
   "postcode": "WC2N",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Singles Social at the National Gallery + Bar! \ud83c\udf89",
@@ -789,7 +481,7 @@
   "tag": "",
   "postcode": "WC2N",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "London Philosophy Cafe \u2013 Christmas Special",
@@ -811,29 +503,7 @@
   "tag": "",
   "postcode": "SE1",
   "image": "",
-  "_run": "2026-12-19"
- },
- {
-  "title": "Networking Event: Founders, Co-Founders, Entrepreneurs for Startups",
-  "venue": "The Hippodrome Casino London",
-  "url": "https://www.eventbrite.co.uk/e/networking-event-founders-co-founders-entrepreneurs-for-startups-tickets-2005084853773",
-  "source": "Eventbrite",
-  "start_date": "2026-12-28",
-  "end_date": null,
-  "time": "18:00",
-  "description": "Meet up with fellow startup brains to swap ideas, share stories, and spark your next big venture.",
-  "category": "Tech",
-  "lens": "Tech",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-09",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "WC2H 7JH",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1155853283%2F2828540380631%2F1%2Foriginal.20251017-131113?w=428&auto=format%2Ccompress&q=75&sharp=10&rect=1%2C0%2C428%2C214&s=1cebf20ec4fb5de5e6a7590e82b3a679",
-  "_run": "2026-12-09"
+  "_run": "2026-12-20"
  },
  {
   "title": "National Gallery Picture Hunt",
@@ -855,7 +525,7 @@
   "tag": "",
   "postcode": "WC2N",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "MACS Goes To...London Museum Smithfield \ud83c\udfdb\ufe0f",
@@ -877,7 +547,7 @@
   "tag": "",
   "postcode": "EC1A",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Rendlesham",
@@ -899,51 +569,7 @@
   "tag": "",
   "postcode": "",
   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/xk/1997a24e-be51-4122-b3bb-f0129297cf35.jpg",
-  "_run": "2026-12-19"
- },
- {
-  "title": "Networking Event: Meet The Startup Founders, Co Founders, Innovators",
-  "venue": "The Hippodrome Casino London",
-  "url": "https://www.eventbrite.co.uk/e/networking-event-meet-the-startup-founders-co-founders-innovators-tickets-2006200214848",
-  "source": "Eventbrite",
-  "start_date": "2026-12-29",
-  "end_date": null,
-  "time": "18:00",
-  "description": "Chill out with startup gurus and game-changers, swap ideas, and spark your next big move in the scene.",
-  "category": "Tech",
-  "lens": "Tech",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-09",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "WC2H 7JH",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199435560%2F2828540380631%2F1%2Foriginal.20261208-203736?crop=focalpoint&fit=crop&w=301&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=8515d37b76b91f678b9de42f60dc71fe",
-  "_run": "2026-12-09"
- },
- {
-  "title": "Graphic Design & Digital Creatives Networking for Startups & Professionals",
-  "venue": "The Hippodrome Casino London",
-  "url": "https://www.eventbrite.co.uk/e/graphic-design-digital-creatives-networking-for-startups-professionals-tickets-2005078343300",
-  "source": "Eventbrite",
-  "start_date": "2026-12-29",
-  "end_date": null,
-  "time": "18:20",
-  "description": "Meet fellow creatives and startup pros for a chill night of networking, ideas, and digital design vibes.",
-  "category": "Fashion & Beauty",
-  "lens": "Tech",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-09",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "WC2H 7JH",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1172392362%2F2920368650211%2F1%2Foriginal.20251205-160611?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=1%2C0%2C1078%2C539&s=733e4ceeb65c82d771535b384a5bfddc",
-  "_run": "2026-12-09"
+  "_run": "2026-12-20"
  },
  {
   "title": "Skate Lates with Aperol Spritz - Soft Life Ski",
@@ -965,7 +591,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "The 90's Art and Fashion exhibition Buy your own ticket",
@@ -987,7 +613,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "A Cure For Brainrot bookclub 04 - Confucius & Bong Joon Ho",
@@ -1009,7 +635,7 @@
   "tag": "",
   "postcode": "E1",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Theatre outing - Eurotrash",
@@ -1031,7 +657,7 @@
   "tag": "",
   "postcode": "SE1",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "\u041d\u0430\u0441\u0442\u043e\u043b\u043a\u0438 - Coup - '\u041f\u0435\u0440\u0435\u0432\u043e\u0440\u043e\u0442'-\u041c\u0430\u0444\u0438\u044f \u0432\u0435\u0447\u0435\u0440",
@@ -1053,7 +679,7 @@
   "tag": "",
   "postcode": "NW1",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "New Year's Eve at Somerset House",
@@ -1075,51 +701,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
- },
- {
-  "title": "New Year's Eve 2026 aboard HMS Wellington",
-  "venue": "HMS Wellington",
-  "url": "https://www.eventbrite.com/e/new-years-eve-2026-aboard-hms-wellington-tickets-2006113622849",
-  "source": "Eventbrite",
-  "start_date": "2026-12-31",
-  "end_date": null,
-  "time": "19:00",
-  "description": "A Spectacular Celebration on London's Historic Floating Landmark\nStep aboard the iconic HMS Wellington and welcome the New Year",
-  "category": "Seasonal & Holiday",
-  "lens": "Other",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-09",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "WC2R 2PN",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199398485%2F16311890507%2F1%2Foriginal.20261208-102220?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.513&fp-y=0.595&s=bdb82cf9e0eb2f839b72e7639775088e",
-  "_run": "2026-12-09"
- },
- {
-  "title": "New Year\u2019s Eve London 2026/27 | Fireworks View Thames Boat Party",
-  "venue": "Westminster Pier",
-  "url": "https://www.eventbrite.co.uk/e/new-years-eve-london-202627-fireworks-view-thames-boat-party-tickets-1996466659522",
-  "source": "Eventbrite",
-  "start_date": "2026-12-31",
-  "end_date": null,
-  "time": "20:00",
-  "description": "Join Pier Pressure\u2019s London New Year\u2019s Eve Boat Party for a four-hour Thames cruise with DJs, drinks and a midnight countdown.",
-  "category": "Seasonal & Holiday",
-  "lens": "Other",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-03",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "SW1A 2JH",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1190206716%2F506322698539%2F1%2Foriginal.20260803-162227?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=a42d7bcc39807a140de91d0d026c0314",
-  "_run": "2026-12-09"
+  "_run": "2026-12-20"
  },
  {
   "title": "Gift Wrapping",
@@ -1141,7 +723,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Tate Modern; Frida exhibition",
@@ -1163,7 +745,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Social at the Guildhall Art Gallery",
@@ -1185,7 +767,7 @@
   "tag": "",
   "postcode": "EC2V",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "\ud83c\udf89 Zen Social at the National Gallery + After Party! \ud83c\udf89",
@@ -1207,7 +789,7 @@
   "tag": "",
   "postcode": "WC2N",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "\ud83c\udf89 Singles at the National Gallery + After Party! \ud83c\udf89",
@@ -1229,7 +811,7 @@
   "tag": "",
   "postcode": "WC2N",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Coffee and Connection - Women on the RISE in business",
@@ -1251,7 +833,7 @@
   "tag": "",
   "postcode": "WC1V",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "London Indie Pub night",
@@ -1273,7 +855,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Kant\u2019s Cave: Topic TBC",
@@ -1295,7 +877,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Lunchtime Iyengar Yoga - Suitable for All",
@@ -1317,7 +899,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Evening Iyengar Yoga - Suitable for All",
@@ -1339,51 +921,29 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
-  "title": "London Creative Networking Event \u2013 Designers, Founders & Startups",
-  "venue": "Sycamore Covent Garden",
-  "url": "https://www.eventbrite.co.uk/e/london-creative-networking-event-designers-founders-startups-tickets-2005569944693",
-  "source": "Eventbrite",
+  "title": "All Out of Bubblegum Film Club 160 / The Incredibles",
+  "venue": "Rio Cinema",
+  "url": "https://www.meetup.com/london-philosophy-collective/events/317481913/",
+  "source": "Meetup",
   "start_date": "2027-01-05",
   "end_date": null,
-  "time": "18:30",
-  "description": "The ultimate networking night in central London.\nConnect with entrepreneurs, investors, creatives, and industry leaders driving change.",
-  "category": "Business & Professional",
-  "lens": "Tech",
+  "time": "7pm",
+  "description": "The Incredibles is a 2004 American animated superhero film written and directed by Brad Bird. Produced by Pixar Animation Studios for Walt Disney Pictures, it stars the voices of Craig T. Nelson, Holly Hunter, Sarah Vowe",
+  "category": "Politics & Ideas",
+  "lens": "Politics & Ideas",
   "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-09",
+  "area": "Hackney",
+  "first_seen": "2026-12-20",
   "score": null,
   "why": "",
   "mixed": false,
   "tag": "",
-  "postcode": "WC2B 5BX",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196173254%2F2774909735751%2F1%2Foriginal.20261020-101520?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=6578bbd8fc280d3f82596dd75f69e585",
-  "_run": "2026-12-09"
- },
- {
-  "title": "The Architecture of Consequence: Beyond Buildings",
-  "venue": "Architectural Association",
-  "url": "https://www.eventbrite.co.uk/e/the-architecture-of-consequence-beyond-buildings-tickets-2005691374894",
-  "source": "Eventbrite",
-  "start_date": "2027-01-05",
-  "end_date": null,
-  "time": "18:30",
-  "description": "This is the keynote lecture following the MArch Jury for the Sustainable Environmental Design Taught Postgraduate Programme.",
-  "category": "Science & Technology",
-  "lens": "Tech",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-09",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "WC1B 3ES",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198982736%2F158269671395%2F1%2Foriginal.20261201-123638?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C198%2C2560%2C1280&s=d828cc5d7e02efacef9cdade372e6500",
-  "_run": "2026-12-09"
+  "postcode": "",
+  "image": "",
+  "_run": "2026-12-20"
  },
  {
   "title": "AI Breakfast Club: Can AI Help Cure Cancer?",
@@ -1405,95 +965,7 @@
   "tag": "",
   "postcode": "",
   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/24/696f3057-c0a7-4fee-8329-0e2d5a316d98.png",
-  "_run": "2026-12-19"
- },
- {
-  "title": "Tech Networking Event by Startup Valley in London",
-  "venue": "Ramen Space",
-  "url": "https://www.eventbrite.com/e/tech-networking-event-by-startup-valley-in-london-tickets-2002609207047",
-  "source": "Eventbrite",
-  "start_date": "2027-01-06",
-  "end_date": null,
-  "time": "18:00",
-  "description": "A focused Pitch and Networking night with live startup pitches, direct investor feedback, and time to meet relevant founders and peers.",
-  "category": "Tech",
-  "lens": "Tech",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-09",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "E8 3GP",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198998734%2F3003053363819%2F1%2Foriginal.20261201-165534?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=102b4718aac685630dc6b06ee189a839",
-  "_run": "2026-12-09"
- },
- {
-  "title": "Startup Pitch & Networking London",
-  "venue": "Ramen Space",
-  "url": "https://www.eventbrite.com/e/startup-pitch-networking-london-tickets-2002609209053",
-  "source": "Eventbrite",
-  "start_date": "2027-01-06",
-  "end_date": null,
-  "time": "18:00",
-  "description": "A focused Pitch and Networking night with live startup pitches, direct investor feedback, and time to meet relevant founders and peers.",
-  "category": "Tech",
-  "lens": "Tech",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-09",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "E8 3GP",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198999053%2F3003053363819%2F1%2Foriginal.20261201-165849?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=1aa723df2bacaa888e7fcd5f4e9097b4",
-  "_run": "2026-12-09"
- },
- {
-  "title": "Startups & Networking London",
-  "venue": "Ramen Space",
-  "url": "https://www.eventbrite.com/e/startups-networking-london-tickets-2002609203035",
-  "source": "Eventbrite",
-  "start_date": "2027-01-06",
-  "end_date": null,
-  "time": "18:00",
-  "description": "A focused Pitch and Networking night with live startup pitches, direct investor feedback, and time to meet relevant founders and peers.",
-  "category": "Tech",
-  "lens": "Tech",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-09",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "E8 3GP",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1188767759%2F3003053363819%2F1%2Foriginal.20260713-172848?w=410&auto=format%2Ccompress&q=75&sharp=10&s=90ffa92b9af041b96bcd68f2de5e6300",
-  "_run": "2026-12-09"
- },
- {
-  "title": "Designing Technology",
-  "venue": "Architectural Association",
-  "url": "https://www.eventbrite.co.uk/e/designing-technology-tickets-2005693282600",
-  "source": "Eventbrite",
-  "start_date": "2027-01-06",
-  "end_date": null,
-  "time": "18:30",
-  "description": "This is the keynote lecture following the MArch Jury for the Emergent Technologies and Design (EmTech) Taught Postgraduate Programme.",
-  "category": "Science & Technology",
-  "lens": "Tech",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-09",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "WC1B 3ES",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198984072%2F158269671395%2F1%2Foriginal.20261201-130930?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C60%2C1920%2C960&s=83f371cef12bc4bcc0aa6c9ad76e08b8",
-  "_run": "2026-12-09"
+  "_run": "2026-12-20"
  },
  {
   "title": "How to Take Control of Your Future",
@@ -1515,29 +987,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
- },
- {
-  "title": "Pattern-Making & Garment Skirt Construction Workshop Programme",
-  "venue": "Edmonton Green Library",
-  "url": "https://www.eventbrite.co.uk/e/pattern-making-garment-skirt-construction-workshop-programme-tickets-2005147826125",
-  "source": "Eventbrite",
-  "start_date": "2027-01-07",
-  "end_date": null,
-  "time": "11:00",
-  "description": "Learn the Foundations of Professional Skirt Pattern Cutting & Garment Development",
-  "category": "Fashion & Beauty",
-  "lens": "Workshops",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-09",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "N9 0TN",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1184584545%2F2997601681317%2F1%2Foriginal.20260514-105418?crop=focalpoint&fit=crop&w=300&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.446&fp-y=0.71&s=d70c97d612ba57e16b347bef94d3ae3b",
-  "_run": "2026-12-09"
+  "_run": "2026-12-20"
  },
  {
   "title": "Museum of Curiosities",
@@ -1559,7 +1009,7 @@
   "tag": "",
   "postcode": "",
   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/lr/09177044-678e-4ac2-bd2c-5d1d6b131093.png",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Philosophy Session/discussion, open for all!",
@@ -1581,7 +1031,7 @@
   "tag": "",
   "postcode": "E11",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Female Founders Raise 2027",
@@ -1603,7 +1053,7 @@
   "tag": "",
   "postcode": "",
   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/na/9f0ba89a-a009-4c97-a0d4-ec0642d4b8f2.png",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Skate Lates with Aperol Spritz - OLUWA",
@@ -1625,7 +1075,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Swing Den",
@@ -1647,7 +1097,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "The Protein Myth \u2013 The Real Science of What We Need",
@@ -1669,7 +1119,29 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
+ },
+ {
+  "title": "Maraoke: A party! With karaoke! And video game jokes???",
+  "venue": "Loading Bar",
+  "url": "https://luma.com/cnmwmyfl",
+  "source": "Luma",
+  "start_date": "2027-01-08",
+  "end_date": "2027-01-08",
+  "time": "7pm",
+  "description": "",
+  "category": "Social",
+  "lens": "Social",
+  "is_free": false,
+  "area": "London",
+  "first_seen": "2026-12-20",
+  "score": null,
+  "why": "",
+  "mixed": false,
+  "tag": "",
+  "postcode": "",
+  "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/s4/1fc128dd-0d93-4c31-bbee-fc1f85a2a9d4.jpg",
+  "_run": "2026-12-20"
  },
  {
   "title": "Rare Grind",
@@ -1691,29 +1163,7 @@
   "tag": "",
   "postcode": "",
   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/y5/3512df2d-bc8c-49ad-8673-05da1b7ad81d.png",
-  "_run": "2026-12-19"
- },
- {
-  "title": "Arts in Community, Philosophy and Psychotherapy Course",
-  "venue": "PHILADELPHIA ASSOCIATION",
-  "url": "https://www.eventbrite.co.uk/e/arts-in-community-philosophy-and-psychotherapy-course-tickets-2004127509330",
-  "source": "Eventbrite",
-  "start_date": "2027-01-09",
-  "end_date": null,
-  "time": "10:30",
-  "description": "The Arts in Community, Philosophy and Psychotherapy runs over 12 Saturdays as an introduction to study at the Philadelphia Association.",
-  "category": "Politics & Ideas",
-  "lens": "Politics & Ideas",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-11-16",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "NW3 1QW",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196935166%2F49765897706%2F1%2Foriginal.20261030-153559?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.475&fp-y=0.625&s=8df814b8cd5772ac35dd718479f6da77",
-  "_run": "2026-12-09"
+  "_run": "2026-12-20"
  },
  {
   "title": "First IT Job Preparation Bootcamp \u2014 CV, Interviews, AI & Real-World Project",
@@ -1735,7 +1185,7 @@
   "tag": "",
   "postcode": "SE17",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "\ud83e\uddf6Offline Women Do Crafts",
@@ -1757,7 +1207,7 @@
   "tag": "",
   "postcode": "",
   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/3s/1947eced-085b-410d-be34-713539b10c03.jpg",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Philosophy in the Park 155 (in The Barbican)",
@@ -1779,7 +1229,7 @@
   "tag": "",
   "postcode": "EC2Y",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Traditional Drawing Atelier at the V&A",
@@ -1801,7 +1251,7 @@
   "tag": "",
   "postcode": "SW7",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "LMTO Sitz",
@@ -1823,7 +1273,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Nature Blueprint \u2014 Cyanotype Taster Workshop",
@@ -1845,7 +1295,7 @@
   "tag": "",
   "postcode": "E14",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "How to Live With Each Other",
@@ -1867,51 +1317,7 @@
   "tag": "",
   "postcode": "WC1R 4RL",
   "image": "https://www.conwayhall.org.uk/wp-content/uploads/2026/12/How-to-Live-With-Each-Other-600x600.jpg",
-  "_run": "2026-12-19"
- },
- {
-  "title": "Choice, Fate & Change: How to live the life you want - Talks in the Pub",
-  "venue": "The Star By Liverpool Street",
-  "url": "https://www.eventbrite.co.uk/e/choice-fate-change-how-to-live-the-life-you-want-talks-in-the-pub-tickets-2005141683753",
-  "source": "Eventbrite",
-  "start_date": "2027-01-11",
-  "end_date": null,
-  "time": "18:00",
-  "description": "Talks in the Pub, from the team behind Seed Talks. A pint, some pub snacks, and everything you never knew about reclaiming agency.",
-  "category": "Health & Wellness",
-  "lens": "Talks",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-09",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "E1 7EZ",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198235907%2F3007158274451%2F1%2Foriginal.20261118-122804?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=334fc1db18b613acadd6696222d47363",
-  "_run": "2026-12-09"
- },
- {
-  "title": "The History of Women & Pubs - Talks in the Pub",
-  "venue": "The Star By Liverpool Street",
-  "url": "https://www.eventbrite.co.uk/e/the-history-of-women-pubs-talks-in-the-pub-tickets-2005024565449",
-  "source": "Eventbrite",
-  "start_date": "2027-01-11",
-  "end_date": null,
-  "time": "20:00",
-  "description": "Talks in the Pub, from the team behind Seed Talks. A pint, some pub snacks, and everything you never knew about the history of women and pub",
-  "category": "Community & Culture",
-  "lens": "Talks",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-09",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "E1 7EZ",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198235907%2F3007158274451%2F1%2Foriginal.20261118-122804?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=334fc1db18b613acadd6696222d47363",
-  "_run": "2026-12-09"
+  "_run": "2026-12-20"
  },
  {
   "title": "How To Recognize and Resist Toxic Power at Work",
@@ -1933,7 +1339,29 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
+ },
+ {
+  "title": "TEiP ST PANCRAS \u2022 S3E10: PLAY | Thought Experiments in Public",
+  "venue": "The Betjeman Arms",
+  "url": "https://www.meetup.com/thought-experiments-in-pubs/events/317872781/",
+  "source": "Meetup",
+  "start_date": "2027-01-11",
+  "end_date": null,
+  "time": "7pm",
+  "description": "**Tickets are available on our new Luma page. You can [get them here.](https://luma.com/wyyobrho)** Open minded discussions and the opportunity to learn from each other \u2764\ufe0f This episode will explore the topic of 'PLAY' by",
+  "category": "Social",
+  "lens": "Social",
+  "is_free": false,
+  "area": "London",
+  "first_seen": "2026-12-20",
+  "score": null,
+  "why": "",
+  "mixed": false,
+  "tag": "",
+  "postcode": "",
+  "image": "",
+  "_run": "2026-12-20"
  },
  {
   "title": "The Romantic History of Copyright",
@@ -1955,29 +1383,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
- },
- {
-  "title": "Startup Funding & Networking: VCs, Angels & Founders",
-  "venue": "Eight Members Club Moorgate",
-  "url": "https://www.eventbrite.co.uk/e/startup-funding-networking-vcs-angels-founders-tickets-2005207456481",
-  "source": "Eventbrite",
-  "start_date": "2027-01-12",
-  "end_date": null,
-  "time": "18:30",
-  "description": "The ultimate networking night in central London.\nConnect with entrepreneurs, investors, creatives, and industry leaders driving change.",
-  "category": "Tech",
-  "lens": "Tech",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-11-30",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "EC2A 2BX",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1190197847%2F2774909735751%2F1%2Foriginal.20260803-144246?crop=focalpoint&fit=crop&w=428&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=3ede07c3932a543899f39f90462d2b88",
-  "_run": "2026-12-09"
+  "_run": "2026-12-20"
  },
  {
   "title": "Architecture on Stage: Peter Apps",
@@ -1999,7 +1405,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "London Clojure Dojo at uSwitch",
@@ -2021,7 +1427,7 @@
   "tag": "",
   "postcode": "SE1",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "The Next Generation with Sarah Bool",
@@ -2043,7 +1449,7 @@
   "tag": "",
   "postcode": "",
   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/ry/41e4379d-b4a3-4411-bc5e-3f96103138a6.png",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Can AI eliminate the need for the mouse, keyboard and the touchscreen?",
@@ -2065,7 +1471,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Can Weight-Loss Medicines Cure Obesity?",
@@ -2087,29 +1493,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
- },
- {
-  "title": "Have a Video Game Idea? Let's Build It Together.",
-  "venue": "Middle Eight Hotel, 66 Great Queen St",
-  "url": "https://www.eventbrite.co.uk/e/have-a-video-game-idea-lets-build-it-together-tickets-2005053611326",
-  "source": "Eventbrite",
-  "start_date": "2027-01-13",
-  "end_date": null,
-  "time": "18:30",
-  "description": "The event is designed for people with little or no development experience as well as experienced professionals looking to collaborate.",
-  "category": "Science & Technology",
-  "lens": "Tech",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-09",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "WC2B 5BX",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198276375%2F3009323320423%2F1%2Foriginal.20261118-212215?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=3ed0fdb87028ffb5be46d16d1fbb4b98",
-  "_run": "2026-12-09"
+  "_run": "2026-12-20"
  },
  {
   "title": "Pam Kijoran",
@@ -2131,7 +1515,7 @@
   "tag": "",
   "postcode": "WC1R 4RL",
   "image": "https://www.conwayhall.org.uk/wp-content/uploads/2026/12/Pam-Kijoran-WEB-600x600.jpg",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "The Inventions that Built Our World",
@@ -2153,7 +1537,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "AI & Cloud London (formerly Cloud Native London), January 2027",
@@ -2175,7 +1559,7 @@
   "tag": "",
   "postcode": "EC4M",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Terence Tao: The Magic of Mathematics",
@@ -2197,7 +1581,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "People's Emergency Briefing: Crouch End",
@@ -2219,7 +1603,7 @@
   "tag": "",
   "postcode": "",
   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/h8/8f8d9114-5764-45a1-9221-cbe0c2162838.jpg",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Can You Be Your Own Therapist?",
@@ -2241,7 +1625,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Where Have We Got To With AI? A New Year Roundtable",
@@ -2263,7 +1647,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "ODSC AI Skills Accelerator | London",
@@ -2285,7 +1669,7 @@
   "tag": "",
   "postcode": "EC2A",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Swing Live!",
@@ -2307,7 +1691,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Women on the RISE - Networking Evening",
@@ -2329,29 +1713,29 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
-  "title": "Intro To Debating - Debate Workshop",
-  "venue": "Theatre Deli, 8th Floor, 8th Floor, Building 3, Moretown, Thomas More Square, London E1W 1YW",
-  "url": "https://www.eventbrite.co.uk/e/intro-to-debating-debate-workshop-tickets-2004922021738",
-  "source": "Eventbrite",
-  "start_date": "2027-01-16",
-  "end_date": null,
-  "time": "11:00",
-  "description": "Looking at how debates work, when they're most appropriate, and where to start if you are preparing to speak in one for the first time.",
-  "category": "Politics & Ideas",
-  "lens": "Politics & Ideas",
+  "title": "Unchrtd & friends: Denim Upcycling Workshop \ud83e\uddf5",
+  "venue": "London, United Kingdom",
+  "url": "https://luma.com/vr33hz1s",
+  "source": "Luma",
+  "start_date": "2027-01-15",
+  "end_date": "2027-01-15",
+  "time": "7pm",
+  "description": "",
+  "category": "Tech",
+  "lens": "Tech",
   "is_free": false,
   "area": "London",
-  "first_seen": "2026-11-23",
+  "first_seen": "2026-12-20",
   "score": null,
   "why": "",
   "mixed": false,
   "tag": "",
-  "postcode": "E1W 1YW",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F911401723%2F40377882414%2F1%2Foriginal.20241204-130027?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C116%2C2500%2C1250&s=1fbdc23305222ff4c6795c331ec08f49",
-  "_run": "2026-12-09"
+  "postcode": "",
+  "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/dx/0e41812c-39b9-4aba-b95e-90b71b9965b0.jpg",
+  "_run": "2026-12-20"
  },
  {
   "title": "Bloomsbury Philosophy Reading Circle: John Stuart Mill's On Liberty - Session 1",
@@ -2373,29 +1757,29 @@
   "tag": "",
   "postcode": "WC1V",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
-  "title": "Dumpling Making & Wine Pairing Hobby Class & Supper Club",
-  "venue": "65 Red Lion St",
-  "url": "https://www.eventbrite.co.uk/e/dumpling-making-wine-pairing-hobby-class-supper-club-tickets-2006066093688",
-  "source": "Eventbrite",
+  "title": "Traditional Drawing Atelier at the V&A",
+  "venue": "Victoria and Albert Museum",
+  "url": "https://www.meetup.com/london-art-museum-creatives/events/317526330/",
+  "source": "Meetup",
   "start_date": "2027-01-16",
   "end_date": null,
-  "time": "17:30",
-  "description": "3 countries, 1 grape. Explore 5 Rieslings from Germany, France and Austria, make 3 regional Chinese wontons and enjoy an 8-dish supper.",
-  "category": "Food & Drink",
-  "lens": "Social",
+  "time": "2:20pm",
+  "description": "This is an atelier drawing class in the **Renaissance and High Renaissance tradition, drawing from the V&A's sculpture collection, usually the Michelangelo casts in the Cast Courts.** *All levels are welcome, from comple",
+  "category": "Art & Design",
+  "lens": "Talks",
   "is_free": false,
   "area": "London",
-  "first_seen": "2026-12-09",
+  "first_seen": "2026-12-20",
   "score": null,
   "why": "",
   "mixed": false,
   "tag": "",
-  "postcode": "WC1R 4NA",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199339843%2F3015166386566%2F1%2Foriginal.20261207-155254?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.464&fp-y=0.058&s=83f5dd87c4be8db01e16e1f717cf431e",
-  "_run": "2026-12-09"
+  "postcode": "SW7",
+  "image": "",
+  "_run": "2026-12-20"
  },
  {
   "title": "Pink Jukebox",
@@ -2417,7 +1801,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Social at Tate Britian on Millbank",
@@ -2439,7 +1823,7 @@
   "tag": "",
   "postcode": "SW1P",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "'Queen Elizabeth II: Her Life in Style' exhibition @ the Kings Art Gallery",
@@ -2461,7 +1845,7 @@
   "tag": "",
   "postcode": "SW1H",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "A New History of Our Future, with Peter Frankopan",
@@ -2483,7 +1867,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Why Good People Behave Badly At Work",
@@ -2505,7 +1889,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Plato: 'Noble Lie' or 'Magnificent Myth'? - Philosophy Cafe",
@@ -2527,7 +1911,7 @@
   "tag": "",
   "postcode": "WC1R",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "January Meetup",
@@ -2549,29 +1933,29 @@
   "tag": "",
   "postcode": "",
   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/34/fbbb5712-314c-4f8c-803a-a7507a30c723.png",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "TEiP ST PANCRAS \u2022 Season Finale: PRESENCE | Thought Experiments in Public",
-  "venue": "The Betjeman Arms",
-  "url": "https://www.meetup.com/thought-experiments-in-pubs/events/317872807/",
-  "source": "Meetup",
+  "venue": "Betjeman Arms",
+  "url": "https://luma.com/37n14huf",
+  "source": "Luma",
   "start_date": "2027-01-18",
-  "end_date": null,
+  "end_date": "2027-01-18",
   "time": "7pm",
-  "description": "RSVPs are closed for now, sign up to our mailing list to be notified when they open: [TEiP NEWS](https://thoughtexperiments.kit.com/) Open minded discussions and the opportunity to learn from each other \u2764\ufe0f This episode w",
-  "category": "Social",
-  "lens": "Social",
+  "description": "",
+  "category": "Tech",
+  "lens": "Tech",
   "is_free": false,
   "area": "London",
-  "first_seen": "2026-12-19",
+  "first_seen": "2026-12-20",
   "score": null,
   "why": "",
   "mixed": false,
   "tag": "",
   "postcode": "",
-  "image": "",
-  "_run": "2026-12-19"
+  "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/w3/3ec1dc0b-90cc-4850-9c5f-3d59483cc649.jpg",
+  "_run": "2026-12-20"
  },
  {
   "title": "Building with Magnets: The Mathematics of Repulsion and Attraction",
@@ -2593,7 +1977,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Citizen Artist",
@@ -2615,29 +1999,7 @@
   "tag": "",
   "postcode": "WC1R 4RL",
   "image": "https://www.conwayhall.org.uk/wp-content/uploads/2026/12/Citizen-Artist-1-V2-600x600.jpg",
-  "_run": "2026-12-19"
- },
- {
-  "title": "Startup & Innovation Networking London | Founders & Entrepreneurs",
-  "venue": "Sycamore Covent Garden",
-  "url": "https://www.eventbrite.co.uk/e/startup-innovation-networking-london-founders-entrepreneurs-tickets-2005514070572",
-  "source": "Eventbrite",
-  "start_date": "2027-01-19",
-  "end_date": null,
-  "time": "18:30",
-  "description": "The ultimate networking night in central London.\nConnect with entrepreneurs, investors, creatives, and industry leaders driving change.",
-  "category": "Tech",
-  "lens": "Tech",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-11-30",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "WC2B 5BX",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1190203496%2F2774909735751%2F1%2Foriginal.20260803-154535?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=478ecfeeeb4cfa46d46b3afbc1410ab0",
-  "_run": "2026-12-09"
+  "_run": "2026-12-20"
  },
  {
   "title": "Do Machines Make Music?",
@@ -2659,7 +2021,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Dance Fitness to K-pop",
@@ -2681,51 +2043,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
- },
- {
-  "title": "Private View: Who Wears the Future?",
-  "venue": "October Gallery",
-  "url": "https://www.eventbrite.co.uk/e/private-view-who-wears-the-future-tickets-2005638301149",
-  "source": "Eventbrite",
-  "start_date": "2027-01-20",
-  "end_date": null,
-  "time": "18:00",
-  "description": "October Gallery Education presents an exhibition exploring culture, identity, memory and the power of creativity to shape who we become.",
-  "category": "Family & Education",
-  "lens": "Openings",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-03",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "WC1N 3AL",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198916058%2F10535875459%2F1%2Foriginal.20261130-150706?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=4cc94ba32731bc07684f294366f0099d",
-  "_run": "2026-12-09"
- },
- {
-  "title": "SOAS Inaugural Lecture: Professors Nimer Sultany & Vanja Hamzi\u0107",
-  "venue": "SOAS Gallery Lecture Theatre",
-  "url": "https://www.eventbrite.com/e/soas-inaugural-lecture-professors-nimer-sultany-vanja-hamzic-tickets-2004769691113",
-  "source": "Eventbrite",
-  "start_date": "2027-01-20",
-  "end_date": null,
-  "time": "18:00",
-  "description": "Join us to celebrate a special milestone for our new professors and hear about their innovative research.",
-  "category": "Politics & Ideas",
-  "lens": "Politics & Ideas",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-03",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "WC1B 5DQ",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198380200%2F2570620421141%2F1%2Foriginal.20261120-091630?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=725937017ff122aa31762761796ec682",
-  "_run": "2026-12-09"
+  "_run": "2026-12-20"
  },
  {
   "title": "Architecture on Stage: Onkruid",
@@ -2747,51 +2065,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
- },
- {
-  "title": "Drink Tank with Paul Kohler MP",
-  "venue": "The Trinity, Borough",
-  "url": "https://www.eventbrite.co.uk/e/drink-tank-with-paul-kohler-mp-tickets-2004893383079",
-  "source": "Eventbrite",
-  "start_date": "2027-01-20",
-  "end_date": null,
-  "time": "19:00",
-  "description": "Drink Tank with Paul Kohler MP.",
-  "category": "Politics & Ideas",
-  "lens": "Politics & Ideas",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-09",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "SE1 1JX",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198074726%2F86501437959%2F1%2Foriginal.20261116-142929?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.042&fp-y=0.452&s=66b588f39d4f6d53ba3a45feeda9eb83",
-  "_run": "2026-12-09"
- },
- {
-  "title": "AI safety in practice (from the frontier lab to the enterprise edge)",
-  "venue": "London, United Kingdom",
-  "url": "https://luma.com/bmju4nb8",
-  "source": "Luma",
-  "start_date": "2027-01-20",
-  "end_date": "2027-01-20",
-  "time": "6pm",
-  "description": "",
-  "category": "Tech",
-  "lens": "Tech",
-  "is_free": true,
-  "area": "London",
-  "first_seen": "2026-12-19",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "",
-  "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/zs/da48fb39-77ed-46df-a4fd-229d6af9ce14.png",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "How Geography Explains Our World, with Tim Marshall",
@@ -2813,7 +2087,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "From Christa Pike to Nidal Hasan: The Trump Regime and the American Death Penalty",
@@ -2835,7 +2109,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Pilates",
@@ -2857,7 +2131,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Pause and Reset: A Guided Wellbeing Session",
@@ -2879,29 +2153,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
- },
- {
-  "title": "Founders & AI: How to Build an AI Startup That Big Tech Can\u2019t Kill",
-  "venue": "The Brew Eagle House - Shoreditch, London Coworking & Office Space",
-  "url": "https://www.eventbrite.com/e/founders-ai-how-to-build-an-ai-startup-that-big-tech-cant-kill-tickets-2004722810893",
-  "source": "Eventbrite",
-  "start_date": "2027-01-21",
-  "end_date": null,
-  "time": "17:00",
-  "description": "Every AI founder\u2019s nightmare: OpenAI or Anthropic ships a new feature in ChatGPT or Claude that wipes out your product overnight.",
-  "category": "Tech",
-  "lens": "Tech",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-03",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "EC1V 1NR",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197781362%2F2929275816961%2F1%2Foriginal.20261111-172159?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f8f281c334d4da773b3ab5a8bb4cc7af",
-  "_run": "2026-12-09"
+  "_run": "2026-12-20"
  },
  {
   "title": "The Revolutionary Neuroscience of Pregnancy and Motherhood",
@@ -2923,7 +2175,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Exhibition Tour | Sanl\u00e9 Sory: Colour Years",
@@ -2945,95 +2197,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
- },
- {
-  "title": "Humans Behind The Models with OpenAI",
-  "venue": "London, United Kingdom",
-  "url": "https://luma.com/x37cbol4",
-  "source": "Luma",
-  "start_date": "2027-01-21",
-  "end_date": "2027-01-21",
-  "time": "6:30pm",
-  "description": "",
-  "category": "Tech",
-  "lens": "Tech",
-  "is_free": true,
-  "area": "London",
-  "first_seen": "2026-12-17",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "",
-  "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/dk/f795257a-50fa-4828-b680-b0321e7131dc.png",
-  "_run": "2026-12-19"
- },
- {
-  "title": "Scale is Another Matter",
-  "venue": "Architectural Association",
-  "url": "https://www.eventbrite.co.uk/e/scale-is-another-matter-tickets-2005639721397",
-  "source": "Eventbrite",
-  "start_date": "2027-01-22",
-  "end_date": null,
-  "time": "14:00",
-  "description": "A one-day summit about today\u2019s relationship between scale and power.",
-  "category": "Politics & Ideas",
-  "lens": "Politics & Ideas",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-09",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "WC1B 3ES",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198919118%2F158269671395%2F1%2Foriginal.20261130-155005?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C60%2C5556%2C2778&s=12642576273882fb8c74a071b6fba44c",
-  "_run": "2026-12-09"
- },
- {
-  "title": "Intensive Training Day (Intermediate/Advanced) - Debate Bootcamp",
-  "venue": "Theatre Deli, 8th Floor, 8th Floor, Building 3, Moretown, Thomas More Square, London E1W 1YW",
-  "url": "https://www.eventbrite.co.uk/e/intensive-training-day-intermediateadvanced-debate-bootcamp-tickets-2005423743401",
-  "source": "Eventbrite",
-  "start_date": "2027-01-23",
-  "end_date": null,
-  "time": "11:00",
-  "description": "Private coaching meets workshop. A tailored learning opportunity for individual development while practicing new skills immediatly.",
-  "category": "Politics & Ideas",
-  "lens": "Politics & Ideas",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-11-25",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "E1W 1YW",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F963256543%2F40377882414%2F1%2Foriginal.20250218-133155?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C130%2C3000%2C1500&s=5732b6655d317f254b0ecde6e4fa7926",
-  "_run": "2026-12-09"
- },
- {
-  "title": "Intro to Public Speaking -  How To Speak Up",
-  "venue": "Theatre Deli, 8th Floor, 8th Floor, Building 3, Moretown, Thomas More Square, London E1W 1YW",
-  "url": "https://www.eventbrite.co.uk/e/intro-to-public-speaking-how-to-speak-up-tickets-2005103570756",
-  "source": "Eventbrite",
-  "start_date": "2027-01-23",
-  "end_date": null,
-  "time": "11:00",
-  "description": "Learn why nerves are a speakers best friend and take back control when you speak. Develop the building blocks all speakers need to be great.",
-  "category": "Politics & Ideas",
-  "lens": "Politics & Ideas",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-03",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "E1W 1YW",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F913390113%2F40377882414%2F1%2Foriginal.20241207-153836?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C67%2C3000%2C1500&s=46f18eebd11cc55b3256cf867e54ff97",
-  "_run": "2026-12-09"
+  "_run": "2026-12-20"
  },
  {
   "title": "Let's Talk About Britain on the World Stage! IN-PERSON session",
@@ -3055,29 +2219,7 @@
   "tag": "",
   "postcode": "WC2R",
   "image": "",
-  "_run": "2026-12-19"
- },
- {
-  "title": "RSVP London - Supper club at Palm 2 Deli",
-  "venue": "156 Lower Clapton Rd, Greater",
-  "url": "https://www.eventbrite.co.uk/e/rsvp-london-supper-club-at-palm-2-deli-tickets-2002509017377",
-  "source": "Eventbrite",
-  "start_date": "2027-01-23",
-  "end_date": null,
-  "time": "18:00",
-  "description": "A night of great food, drink and conversation at Palm 2 Deli",
-  "category": "Food & Drink",
-  "lens": "Social",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-11-16",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "E5 0QJ",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195934567%2F3006329813537%2F1%2Foriginal.20261016-110547?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.552&s=f6059fc3e440c6cd3c4297b55315f090",
-  "_run": "2026-12-09"
+  "_run": "2026-12-20"
  },
  {
   "title": "Philosophy in the Park 156 (in The Barbican)",
@@ -3099,51 +2241,7 @@
   "tag": "",
   "postcode": "EC2Y",
   "image": "",
-  "_run": "2026-12-19"
- },
- {
-  "title": "Traditional Drawing Atelier at the V&A",
-  "venue": "Victoria and Albert Museum",
-  "url": "https://www.meetup.com/london-art-museum-creatives/events/317526425/",
-  "source": "Meetup",
-  "start_date": "2027-01-23",
-  "end_date": null,
-  "time": "2:20pm",
-  "description": "This is an atelier drawing class in the **Renaissance and High Renaissance tradition, drawing from the V&A's sculpture collection, usually the Michelangelo casts in the Cast Courts.** *All levels are welcome, from comple",
-  "category": "Art & Design",
-  "lens": "Talks",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-17",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "SW7",
-  "image": "",
-  "_run": "2026-12-19"
- },
- {
-  "title": "DevFest London 2026",
-  "venue": "Imperial College London",
-  "url": "https://luma.com/iktknx0c",
-  "source": "Luma",
-  "start_date": "2027-01-23",
-  "end_date": "2027-01-23",
-  "time": "9am",
-  "description": "",
-  "category": "Tech",
-  "lens": "Tech",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-17",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "",
-  "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/4h/dd192f49-3d19-4071-9ed0-685074746752.jpg",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Relaxed\u00a0Opening of \u2018Audrey Amiss'\u00a0and \u2018Rudy Loewe' exhibitions",
@@ -3165,51 +2263,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
- },
- {
-  "title": "Debate:  Has Contemporary Anti-Racism Become Divisive and Harmful?",
-  "venue": "Tea House Theatre",
-  "url": "https://www.eventbrite.co.uk/e/debate-has-contemporary-anti-racism-become-divisive-and-harmful-tickets-2005756490657",
-  "source": "Eventbrite",
-  "start_date": "2027-01-25",
-  "end_date": null,
-  "time": "18:30",
-  "description": "Has the current forms of anti-racism become a new form of anti-white racism, or is the colour-blind approach simply too na\u00efve?",
-  "category": "Politics & Ideas",
-  "lens": "Politics & Ideas",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-03",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "SE11 5HL",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199044985%2F116332016471%2F1%2Foriginal.20261202-080215?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C159%2C940%2C470&s=d1734a1e02db52db71349ee71a0c9c7a",
-  "_run": "2026-12-09"
- },
- {
-  "title": "Bodies by Atelier - Life drawing",
-  "venue": "Mare Street Market Kings Cross",
-  "url": "https://www.eventbrite.co.uk/e/bodies-by-atelier-life-drawing-tickets-2006132499309",
-  "source": "Eventbrite",
-  "start_date": "2027-01-25",
-  "end_date": null,
-  "time": "18:40",
-  "description": "Nude life drawing with Atelier Social",
-  "category": "Hobbies & Special Interest",
-  "lens": "Workshops",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-09",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "N1C 4DY",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198090177%2F2688081211101%2F1%2Foriginal.20261116-173620?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=fc3f76eaa5dd562ff467960414355e46",
-  "_run": "2026-12-09"
+  "_run": "2026-12-20"
  },
  {
   "title": "The Race Against the Most Destructive Force in Nature",
@@ -3231,7 +2285,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "TEiP ST PANCRAS \u2022 S4E1: CRIME | Thought Experiments in Public",
@@ -3241,7 +2295,7 @@
   "start_date": "2027-01-25",
   "end_date": null,
   "time": "7pm",
-  "description": "RSVPs are closed for now, sign up to our mailing list to be notified when they open: [TEiP NEWS](https://thoughtexperiments.kit.com/) Open minded discussions and the opportunity to learn from each other \u2764\ufe0f This episode w",
+  "description": "**Tickets are available on our new Luma page. You can [get them here](https://luma.com/psp9ck7j).** Open minded discussions and the opportunity to learn from each other \u2764\ufe0f This episode will explore the topic of 'CRIME' b",
   "category": "Social",
   "lens": "Social",
   "is_free": false,
@@ -3253,7 +2307,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Terence Tao: The Magic of Mathematics",
@@ -3275,7 +2329,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "The Internet and the First Fight for Free Culture",
@@ -3297,7 +2351,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Total Barre",
@@ -3319,7 +2373,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "National Centre for Arts Education Launch Event",
@@ -3341,7 +2395,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Beirut 1983: The Origins of the Long War in the Middle East",
@@ -3363,7 +2417,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Reply & Google Cloud Techie Meetup (Q1 2027)",
@@ -3385,7 +2439,7 @@
   "tag": "",
   "postcode": "SW1W",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "JS Monthly London January Meetup #214",
@@ -3407,7 +2461,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "The Chaotic Solar System",
@@ -3429,7 +2483,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Mindful Pilates",
@@ -3451,7 +2505,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Gentle Restorative Yoga",
@@ -3473,51 +2527,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
- },
- {
-  "title": "Designing the just transition",
-  "venue": "Central House, Room 225",
-  "url": "https://www.eventbrite.co.uk/e/designing-the-just-transition-tickets-2004758371255",
-  "source": "Eventbrite",
-  "start_date": "2027-01-27",
-  "end_date": null,
-  "time": "17:30",
-  "description": "Join us for an evening discussion where author Damian White will be talking about his work and his latest book with Nicholas Pevzner.",
-  "category": "Politics & Ideas",
-  "lens": "Politics & Ideas",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-09",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "WC1H 0NN",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197832629%2F229802870024%2F1%2Foriginal.20261112-100348?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=217a6ad1cd61503497123b8f6e5ada57",
-  "_run": "2026-12-09"
- },
- {
-  "title": "Trends in Defence Tech",
-  "venue": "Bird & Bird",
-  "url": "https://www.eventbrite.co.uk/e/trends-in-defence-tech-tickets-2005087200793",
-  "source": "Eventbrite",
-  "start_date": "2027-01-27",
-  "end_date": null,
-  "time": "18:00",
-  "description": "Join WiTT for a discussion of the latest technology trends in the defence sector",
-  "category": "Politics & Ideas",
-  "lens": "Politics & Ideas",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-09",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "EC4A 1JP",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1182160588%2F3000991917%2F1%2Foriginal.20260414-182319?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=2c98cd5fcfb941bea8e461f9396dbc3d",
-  "_run": "2026-12-09"
+  "_run": "2026-12-20"
  },
  {
   "title": "Course| Behind the Scenes: How The Photographers' Gallery works",
@@ -3539,7 +2549,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Dance of the Droplets: Earth\u2019s Freshwater Carousel and How It Is Changing",
@@ -3561,51 +2571,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
- },
- {
-  "title": "Meet the Founder: Practical AI for Small Businesses | Do More with AI",
-  "venue": "LABS House",
-  "url": "https://www.eventbrite.co.uk/e/meet-the-founder-practical-ai-for-small-businesses-do-more-with-ai-tickets-2005505137854",
-  "source": "Eventbrite",
-  "start_date": "2027-01-28",
-  "end_date": null,
-  "time": "12:00",
-  "description": "Discover how small business founders are using AI in practice, hear from their experiences, and find out how to get started with AI.",
-  "category": "Tech",
-  "lens": "Tech",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-09",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "WC1A 2TH",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198910103%2F2637850923261%2F1%2Foriginal.20261130-132554?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=145de3d7c8c3b873f4bd5d1a784dcf4a",
-  "_run": "2026-12-09"
- },
- {
-  "title": "Friends In Fashion London - Rooftop Fashion Party",
-  "venue": "Solaya London",
-  "url": "https://www.eventbrite.co.uk/e/friends-in-fashion-london-rooftop-fashion-party-tickets-2004372426885",
-  "source": "Eventbrite",
-  "start_date": "2027-01-28",
-  "end_date": null,
-  "time": "19:00",
-  "description": "Style & Sound presents Friends In Fashion, a networking party for creatives who work in fashion",
-  "category": "Fashion & Beauty",
-  "lens": "Other",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-03",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "EC2A 3DT",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197254901%2F346535805419%2F1%2Foriginal.20230820-095617?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C5000%2C2500&s=266393567d39e68d1a3f3fa76cb406a5",
-  "_run": "2026-12-09"
+  "_run": "2026-12-20"
  },
  {
   "title": "Teachers\u2019 Session: Looking at & playing with photographs, together",
@@ -3627,7 +2593,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Ahmed Al Ahmed: The Bondi Beach Hero\u2019s Story of Bravery and Sacrifice",
@@ -3649,7 +2615,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Audio Description Tour: Cecilia Vicu\u00f1a",
@@ -3671,7 +2637,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "The Lost Music of Auschwitz",
@@ -3693,7 +2659,7 @@
   "tag": "",
   "postcode": "WC1R 4RL",
   "image": "https://www.conwayhall.org.uk/wp-content/uploads/2026/12/Lost-Music-of-Auschwitz-HERO-600x600.png",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "An Evening with the Centurian Archive",
@@ -3715,7 +2681,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Bishopsgate Ballroom",
@@ -3737,7 +2703,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Free Friday Philosophy: Desire",
@@ -3759,7 +2725,7 @@
   "tag": "",
   "postcode": "WC1R",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "\ud835\udd07\ud835\udd22\ud835\udd30\ud835\udd26\ud835\udd2f\ud835\udd22 | \ud835\udd3d\ud835\udd63\ud835\udd56\ud835\udd56 \ud835\udd3d\ud835\udd63\ud835\udd5a\ud835\udd55\ud835\udd52\ud835\udd6a \u1d18\u029c\u026a\u029f\u1d0f\ua731\u1d0f\u1d18\u029c\u028f",
@@ -3781,7 +2747,7 @@
   "tag": "",
   "postcode": "WC1V",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "\u2018The Kissing Girls of Spitalfields\u2019: an LGBTQ+ History Tour of the East End",
@@ -3803,51 +2769,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
- },
- {
-  "title": "AI Hackathon, powered by CapCut",
-  "venue": "London Film School",
-  "url": "https://www.eventbrite.co.uk/e/ai-hackathon-powered-by-capcut-tickets-2004643621034",
-  "source": "Eventbrite",
-  "start_date": "2027-01-30",
-  "end_date": null,
-  "time": "10:00",
-  "description": "Make a short film in one day using CapCut\u2019s AI tools, with guidance from LFS tutors, a big screen screening and prizes.",
-  "category": "Tech",
-  "lens": "Tech",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-09",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "WC2H 9UB",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197665446%2F256816890683%2F1%2Foriginal.20261110-094016?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=e629fa0dfb2b0e2f9b10cb764fe27c36",
-  "_run": "2026-12-09"
- },
- {
-  "title": "Intro To  Negotiation - Practice Led Training",
-  "venue": "Theatre Deli, 8th Floor, 8th Floor, Building 3, Moretown, Thomas More Square, London E1W 1YW",
-  "url": "https://www.eventbrite.co.uk/e/intro-to-negotiation-practice-led-training-tickets-2005427481582",
-  "source": "Eventbrite",
-  "start_date": "2027-01-30",
-  "end_date": null,
-  "time": "11:00",
-  "description": "In this workshop, you will learn how debate skills can help you negotiate a good deal as well as win arguments and why.",
-  "category": "Politics & Ideas",
-  "lens": "Politics & Ideas",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-03",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "E1W 1YW",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F912129543%2F40377882414%2F1%2Foriginal.20241205-114517?w=300&auto=format%2Ccompress&q=75&sharp=10&s=2580167e167b641998c063af297a89e3",
-  "_run": "2026-12-09"
+  "_run": "2026-12-20"
  },
  {
   "title": "Nature Blueprint \u2014 Cyanotype Taster Workshop",
@@ -3869,7 +2791,7 @@
   "tag": "",
   "postcode": "E14",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Listening session: Sounds of Sanl\u00e9 Sory with TrYb",
@@ -3891,7 +2813,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Young Barbican Events: irl sessions",
@@ -3913,7 +2835,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "The Power of Questions",
@@ -3935,7 +2857,7 @@
   "tag": "",
   "postcode": "WC1R 4RL",
   "image": "https://www.conwayhall.org.uk/wp-content/uploads/2026/12/The-Power-of-Questions-600x600.jpg",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Empire At The Edge Of The World",
@@ -3957,7 +2879,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "The Big Bet: Prediction Markets and the Future of Democracy",
@@ -3979,7 +2901,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "AI as Muse? Creativity, Provocation and Human Ownership",
@@ -4001,29 +2923,29 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
-  "title": "Creations Atelier Monthly Networking Event, House of Estila, Farringdon",
-  "venue": "HOUSE OF ESTILA",
-  "url": "https://www.eventbrite.co.uk/e/creations-atelier-monthly-networking-event-house-of-estila-farringdon-tickets-2006046667584",
-  "source": "Eventbrite",
-  "start_date": "2027-02-03",
+  "title": "All Out of Bubblegum Film Club 163 / Groundhog Day",
+  "venue": "Rio Cinema",
+  "url": "https://www.meetup.com/london-philosophy-collective/events/317847595/",
+  "source": "Meetup",
+  "start_date": "2027-02-02",
   "end_date": null,
-  "time": "17:00",
-  "description": "Creations Atelier is delighted to invite artists, interior designers, architects, creatives and property experts to our networking event.",
-  "category": "Business & Professional",
-  "lens": "Other",
+  "time": "7pm",
+  "description": "Groundhog Day is a 1993 American fantasy romantic comedy film directed by Harold Ramis, who co-wrote the screenplay with Danny Rubin. Starring Bill Murray, Andie MacDowell, and Chris Elliott, it tells the story of a cyni",
+  "category": "Politics & Ideas",
+  "lens": "Politics & Ideas",
   "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-09",
+  "area": "Hackney",
+  "first_seen": "2026-12-20",
   "score": null,
   "why": "",
   "mixed": false,
   "tag": "",
-  "postcode": "EC1M 5RR",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1178900317%2F730648737243%2F1%2Foriginal.20260303-140826?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=162%2C0%2C1276%2C638&s=32937ea60aaa1dea6ce378b2a4d3b1d7",
-  "_run": "2026-12-09"
+  "postcode": "",
+  "image": "",
+  "_run": "2026-12-20"
  },
  {
   "title": "The Infectious Mind: A History of Social Contagion",
@@ -4045,7 +2967,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "One Gay Man's Accidental Creation of the Modern Tattoo Industry",
@@ -4067,29 +2989,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
- },
- {
-  "title": "Lunchtime Talk: A Tale of Two Maps - John Rocque\u2019s Georgian London",
-  "venue": "The London Archives",
-  "url": "https://www.eventbrite.co.uk/e/lunchtime-talk-a-tale-of-two-maps-john-rocques-georgian-london-tickets-2004946045594",
-  "source": "Eventbrite",
-  "start_date": "2027-02-04",
-  "end_date": null,
-  "time": "12:30",
-  "description": "Join Dr John Montague to explore new research into the life and work of John Rocque - and how Rocque's remarkable maps of London were made.",
-  "category": "Community & Culture",
-  "lens": "Talks",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-09",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "EC1R 0HB",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198152082%2F765499275203%2F1%2Foriginal.20261117-114938?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.157&fp-y=0.468&s=c89cb7be2b634ed00dca6cbc0403839e",
-  "_run": "2026-12-09"
+  "_run": "2026-12-20"
  },
  {
   "title": "Exhibition Tour | William Eggleston: All that goes unnoticed",
@@ -4111,7 +3011,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Ark: A Visual Treasure of Earth\u2019s Living Wonders",
@@ -4133,7 +3033,7 @@
   "tag": "",
   "postcode": "WC1R 4RL",
   "image": "https://www.conwayhall.org.uk/wp-content/uploads/2026/12/Ark-Landscape-600x487.png",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Philosophy in the Park 157 (in The Barbican)",
@@ -4155,7 +3055,7 @@
   "tag": "",
   "postcode": "EC2Y",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Uncovering LGBTQ+ Literature: History, Context, and Forgotten Gems",
@@ -4177,7 +3077,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Nature Blueprint \u2014 Cyanotype Taster Workshop",
@@ -4199,7 +3099,7 @@
   "tag": "",
   "postcode": "E14",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "The Queer Thing About Sin",
@@ -4221,7 +3121,7 @@
   "tag": "",
   "postcode": "WC1R 4RL",
   "image": "https://www.conwayhall.org.uk/wp-content/uploads/2026/12/The-Queer-Thing-About-Sin-600x600.jpeg",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "The Havana Syndrome: Is the US Government Hiding the Truth?",
@@ -4243,7 +3143,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "The Great Green Mirage",
@@ -4265,7 +3165,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Archive Tour \u2013 LGBTQIA+ Collections",
@@ -4287,7 +3187,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Big Little Lives: Recovering the Histories of Everyone Else",
@@ -4309,7 +3209,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Meetup #19",
@@ -4331,7 +3231,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "The Dark Ages: A New History for Our Times",
@@ -4353,7 +3253,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "ENCORE",
@@ -4375,7 +3275,7 @@
   "tag": "",
   "postcode": "WC1R 4RL",
   "image": "https://www.conwayhall.org.uk/wp-content/uploads/2026/12/SPEAKERS-WEB-2-600x600.png",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Simon Sebag Montefiore \u2013 The Making of the Modern Middle East",
@@ -4397,29 +3297,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
- },
- {
-  "title": "Go\u00fbt\u00e9 Bon Supper Club: Food Love",
-  "venue": "Enola's Kitchen",
-  "url": "https://www.eventbrite.co.uk/e/goute-bon-supper-club-food-love-tickets-2006061562134",
-  "source": "Eventbrite",
-  "start_date": "2027-02-12",
-  "end_date": null,
-  "time": "18:30",
-  "description": "Tantalising 3 course tasting menu with games and pure vibes! Go\u00fbt\u00e9 Bon, sa bon! Caribbean fusion food and beverages that taste fabulous!",
-  "category": "Food & Drink",
-  "lens": "Social",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-09",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "E2 7RU",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199332163%2F2753158565961%2F1%2Foriginal.20261207-133944?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.488&fp-y=0.251&s=cac05aace9a764d6e1d24f355b4586da",
-  "_run": "2026-12-09"
+  "_run": "2026-12-20"
  },
  {
   "title": "The Story of the Bayeux Tapestry: Unravelling the Norman Conquest",
@@ -4441,7 +3319,7 @@
   "tag": "ideas",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Roaring Girls and Mollies",
@@ -4463,7 +3341,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Constella Philharmonic",
@@ -4485,7 +3363,7 @@
   "tag": "",
   "postcode": "WC1R 4RL",
   "image": "https://www.conwayhall.org.uk/wp-content/uploads/2026/12/Constella-Philharmonic-c-Tim-Lutton-600x600.png",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Kink In The Archive IV",
@@ -4507,7 +3385,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Andy Wilman, co-creator of TOP GEAR and THE GRAND TOUR",
@@ -4529,7 +3407,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Sir Martin Rees: Secrets of the Cosmos",
@@ -4551,7 +3429,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "How Four Industries Are Making Us Sick and How We Can Reclaim Control",
@@ -4573,7 +3451,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Journalism as a Public Good",
@@ -4595,29 +3473,29 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
-  "title": "LOSD Panel Debate, Awards & Networking at the Houses of Parliament",
-  "venue": "Houses of Parliament",
-  "url": "https://www.eventbrite.co.uk/e/losd-panel-debate-awards-networking-at-the-houses-of-parliament-tickets-2002274028519",
-  "source": "Eventbrite",
+  "title": "Lunchtime Iyengar Yoga - Suitable for All",
+  "venue": "Bishopsgate Institute",
+  "url": "https://www.bishopsgate.org.uk/whats-on/activity/lunchtime-iyengar-yoga-suitable-for-all-feb-mar",
+  "source": "Bishopsgate Institute",
   "start_date": "2027-02-16",
   "end_date": null,
-  "time": "17:00",
-  "description": "Join LOSD in London for an evening of discussion, awards and networking.",
-  "category": "Politics & Ideas",
-  "lens": "Politics & Ideas",
+  "time": "",
+  "description": "",
+  "category": "Talks",
+  "lens": "Talks",
   "is_free": false,
-  "area": "London",
-  "first_seen": "2026-11-23",
+  "area": "Liverpool Street",
+  "first_seen": "2026-12-20",
   "score": null,
   "why": "",
   "mixed": false,
   "tag": "",
-  "postcode": "SW1P 3JY",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1194345468%2F1946986364393%2F1%2Foriginal.20260925-090550?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.061&fp-y=0.534&s=03d9fd724d726ba9a860e8f85b95409c",
-  "_run": "2026-12-09"
+  "postcode": "",
+  "image": "",
+  "_run": "2026-12-20"
  },
  {
   "title": "Count Binface: Make Earth Great Again",
@@ -4639,7 +3517,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Geoffrey Hinton & Yuval Noah Harari",
@@ -4661,7 +3539,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Who Benefits from the War on Drugs?",
@@ -4683,7 +3561,51 @@
   "tag": "",
   "postcode": "WC1R 4RL",
   "image": "https://www.conwayhall.org.uk/wp-content/uploads/2026/12/Who-Benefits-from-the-War-on-Drugs-600x600.jpg",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
+ },
+ {
+  "title": "AWS AI In Practice #9",
+  "venue": "AutogenAI",
+  "url": "https://www.meetup.com/awsuguk-ai-in-practice/events/317657475/",
+  "source": "Meetup",
+  "start_date": "2027-02-17",
+  "end_date": null,
+  "time": "6pm",
+  "description": "Welcome to our February Event This is a holding page, details will be updated around 6 weeks prior to the event. A big thank you to our sponsor [UBDS Digital](https://rebrand.ly/ubdsdigital) **Programme**: 18:00: Arrival",
+  "category": "Tech",
+  "lens": "Tech",
+  "is_free": false,
+  "area": "London",
+  "first_seen": "2026-12-20",
+  "score": null,
+  "why": "",
+  "mixed": false,
+  "tag": "",
+  "postcode": "N1",
+  "image": "",
+  "_run": "2026-12-20"
+ },
+ {
+  "title": "STOICISM: THE ART OF LIVING IN HARMONY WITH THE UNIVERSE",
+  "venue": "The White Hart, Southwark",
+  "url": "https://www.meetup.com/interesting-talks-deeper-conversation/events/317862581/",
+  "source": "Meetup",
+  "start_date": "2027-02-17",
+  "end_date": null,
+  "time": "7pm",
+  "description": "**STOICISM: THE ART OF LIVING IN HARMONY WITH THE UNIVERSE** How can we discover inner peace in a world of constant change, uncertainty and complexity? What does it mean to live in harmony with nature, ourselves and the ",
+  "category": "Art & Design",
+  "lens": "Talks",
+  "is_free": false,
+  "area": "London",
+  "first_seen": "2026-12-20",
+  "score": null,
+  "why": "",
+  "mixed": false,
+  "tag": "",
+  "postcode": "SE1",
+  "image": "",
+  "_run": "2026-12-20"
  },
  {
   "title": "Language Revitalisation and the (In)Visibility of Indigenous Languages",
@@ -4705,29 +3627,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
- },
- {
-  "title": "Adam Dant: The Maps of London - myths and legends",
-  "venue": "Hanbury Hall",
-  "url": "https://www.eventbrite.co.uk/e/adam-dant-the-maps-of-london-myths-and-legends-tickets-2001629549866",
-  "source": "Eventbrite",
-  "start_date": "2027-02-18",
-  "end_date": null,
-  "time": "19:00",
-  "description": "Celebrated local artist Adam Dant discusses his enduring love for maps of London and reveals their myths and legends.",
-  "category": "Politics & Ideas",
-  "lens": "Politics & Ideas",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-09",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "E1 6QR",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1193855026%2F3014495960204%2F1%2Foriginal.20260918-172845?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=86cd07a863b40b3e1d5be5fa2ffd3374",
-  "_run": "2026-12-09"
+  "_run": "2026-12-20"
  },
  {
   "title": "The Strange Death of the Sicilian Mafia",
@@ -4749,7 +3649,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Nazanin Zaghari-Ratcliffe: On Freedom",
@@ -4771,29 +3671,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
- },
- {
-  "title": "Lady Fingers Supper Club",
-  "venue": "Palm 2",
-  "url": "https://www.eventbrite.co.uk/e/lady-fingers-supper-club-tickets-2005498786858",
-  "source": "Eventbrite",
-  "start_date": "2027-02-19",
-  "end_date": null,
-  "time": "19:00",
-  "description": "Join Phoebe Grace Ruia for her first supper club, Lady Fingers, at Palm 2 Deli on 19th February.",
-  "category": "Food & Drink",
-  "lens": "Social",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-11-30",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "E5 0QJ",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198731316%2F549666369157%2F1%2Foriginal.20261126-094715?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=d10597f8a81551763a59bcbbac261ae4",
-  "_run": "2026-12-09"
+  "_run": "2026-12-20"
  },
  {
   "title": "Haunted London: Ghosts, Murder, Magic and the Highgate Vampire",
@@ -4815,29 +3693,7 @@
   "tag": "",
   "postcode": "WC1R 4RL",
   "image": "https://www.conwayhall.org.uk/wp-content/uploads/2026/12/HauntedKew-c-Jonathan-S-Farley-600x600.png",
-  "_run": "2026-12-19"
- },
- {
-  "title": "Fashion Show During London Fashion Week",
-  "venue": "99-101 Kingsland Rd",
-  "url": "https://www.eventbrite.com/e/fashion-show-during-london-fashion-week-tickets-1971483253482",
-  "source": "Eventbrite",
-  "start_date": "2027-02-20",
-  "end_date": null,
-  "time": "19:30",
-  "description": "Join us for fashion's top open to the public event for independent brands featuring our award winning runway show & pop up market",
-  "category": "Fashion & Beauty",
-  "lens": "Other",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-11-23",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "E2 8AG",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1188615316%2F555841001127%2F1%2Foriginal.20260710-151109?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=38ff7d632eb58144af0d591f4ae6ba6b",
-  "_run": "2026-12-09"
+  "_run": "2026-12-20"
  },
  {
   "title": "An Audience with Alan Titchmarsh",
@@ -4859,7 +3715,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Mo Gawdat: A Human\u2019s Guide to Living in the World of AI",
@@ -4881,7 +3737,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "How Urgently Do We Need New Antibiotics?",
@@ -4903,7 +3759,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "An Evening With Dr Orna Guralnik",
@@ -4925,7 +3781,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Madeleine Brown",
@@ -4947,29 +3803,7 @@
   "tag": "",
   "postcode": "WC1R 4RL",
   "image": "https://www.conwayhall.org.uk/wp-content/uploads/2026/12/Madeleine-Brown-WEB-600x600.jpg",
-  "_run": "2026-12-19"
- },
- {
-  "title": "The London Trader Show 2027",
-  "venue": "Leonardo Royal Hotel London Tower Bridge",
-  "url": "https://www.eventbrite.co.uk/e/the-london-trader-show-2027-tickets-2005508153875",
-  "source": "Eventbrite",
-  "start_date": "2027-02-26",
-  "end_date": null,
-  "time": "09:30",
-  "description": "Maximise your trading profit.  Minimise risk.  Be a consistent and successful trader.  Network with other traders.",
-  "category": "Politics & Ideas",
-  "lens": "Politics & Ideas",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-09",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "E1 8GP",
-  "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F395553069%2F85868192051%2F1%2Foriginal.20221117-185925?w=400&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C100%2C400%2C200&s=ad16c7a9dce770a3004a7a5cbe9cf229",
-  "_run": "2026-12-09"
+  "_run": "2026-12-20"
  },
  {
   "title": "How does Cinema Help Us Deal with Loss?",
@@ -4991,7 +3825,7 @@
   "tag": "",
   "postcode": "WC1R 4RL",
   "image": "https://www.conwayhall.org.uk/wp-content/uploads/2026/12/picnic_4-600x600.jpg",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "The Future as a Political Idea",
@@ -5013,7 +3847,7 @@
   "tag": "",
   "postcode": "WC1R 4RL",
   "image": "https://www.conwayhall.org.uk/wp-content/uploads/2026/12/The-Future-as-a-Politicl-Idea-600x600.jpeg",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "How to Socialise with the Dead",
@@ -5035,7 +3869,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "The Prediction Revolution: AI and the Future of Science",
@@ -5057,7 +3891,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "AI as Companion? From Digital Pets to Simulated Empathy",
@@ -5079,7 +3913,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "The Making of Britain With Dan Snow",
@@ -5101,7 +3935,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "An Evening With Gis\u00e8le Pelicot: A Hymn to Life",
@@ -5123,7 +3957,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Cloudy, with a Chance of Orange Rain",
@@ -5145,7 +3979,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Energy, Energy, Everywhere: Tapping into Earth\u2019s Natural Energy Systems",
@@ -5167,7 +4001,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "'Tenderness and Rage' Workshops for Schools",
@@ -5189,7 +4023,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "The Ethical Gala 2027",
@@ -5211,7 +4045,7 @@
   "tag": "",
   "postcode": "WC1R 4RL",
   "image": "https://www.conwayhall.org.uk/wp-content/uploads/2026/12/20240905-SA908851-Enhanced-NR-600x600.jpg",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Richard Dawkins \u2013 42 Tales from Life",
@@ -5233,7 +4067,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Predators: How Nature\u2019s Killers Shape Life on Earth",
@@ -5255,7 +4089,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "A. C. Grayling on the Ideas that Shaped Our World",
@@ -5277,7 +4111,7 @@
   "tag": "",
   "postcode": "WC1R 4RL",
   "image": "https://www.conwayhall.org.uk/wp-content/uploads/2026/12/AC-Grayling-Conway-Hall-600x500.png",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "How We Can Protect Our Ocean",
@@ -5299,7 +4133,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "How to Agree to Disagree",
@@ -5321,7 +4155,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "A History of Black People and Alternative Music",
@@ -5343,7 +4177,7 @@
   "tag": "",
   "postcode": "WC1R 4RL",
   "image": "https://www.conwayhall.org.uk/wp-content/uploads/2026/07/A-History-of-Black-People-and-Alternative-Music-600x600.jpg",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "Brother Tree Sound",
@@ -5365,7 +4199,7 @@
   "tag": "",
   "postcode": "WC1R 4RL",
   "image": "https://www.conwayhall.org.uk/wp-content/uploads/2026/12/Brother-Tree-Sound-WEB-600x600.jpg",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
  },
  {
   "title": "What Does it Mean to be Watched?",
@@ -5387,6 +4221,28 @@
   "tag": "",
   "postcode": "WC1R 4RL",
   "image": "https://www.conwayhall.org.uk/wp-content/uploads/2026/12/Cache_Fotos.0016-600x600.jpg",
-  "_run": "2026-12-19"
+  "_run": "2026-12-20"
+ },
+ {
+  "title": "Conway Hall News Club",
+  "venue": "Conway Hall",
+  "url": "https://www.conwayhall.org.uk/whats-on/event/conway-hall-news-club-2/",
+  "source": "Conway Hall",
+  "start_date": "2027-03-20",
+  "end_date": "2027-03-20",
+  "time": "2pm",
+  "description": "Welcome to the Conway Hall News Club - like a book club, but for news!",
+  "category": "Talks",
+  "lens": "Talks",
+  "is_free": false,
+  "area": "London",
+  "first_seen": "2026-12-20",
+  "score": null,
+  "why": "",
+  "mixed": false,
+  "tag": "",
+  "postcode": "WC1R 4RL",
+  "image": "https://www.conwayhall.org.uk/wp-content/uploads/2026/08/CH-News-Club-2-600x600.jpg",
+  "_run": "2026-12-20"
  }
 ]
