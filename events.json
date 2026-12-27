@@ -1,49 +1,5 @@
 [
  {
-  "title": "Practical Philosophy Club (PPC) - London \ud83c\uddec\ud83c\udde7 RSVPs closed",
-  "venue": "Around Aldgate",
-  "url": "https://www.meetup.com/practical-philosophy-club-london-uk/events/317762352/",
-  "source": "Meetup",
-  "start_date": "2026-12-26",
-  "end_date": null,
-  "time": "2pm",
-  "description": "RSVP here: https://app.practicalphilosophy.club/chapters/818f58e5-8fb9-4275-9c71-36523ee30220 Last week we had 19 people attend. Currently 22 people have RSVPd for 26/12. Only RSVP if you are CERTAIN you can make it for ",
-  "category": "Politics & Ideas",
-  "lens": "Politics & Ideas",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-10",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "",
-  "image": "",
-  "_run": "2026-12-26"
- },
- {
-  "title": "Boxing Day Drinks @ Shakespeares Head",
-  "venue": "Shakespeare\u2019s Head",
-  "url": "https://www.meetup.com/the-real-over-40s/events/312551715/",
-  "source": "Meetup",
-  "start_date": "2026-12-26",
-  "end_date": null,
-  "time": "3pm",
-  "description": "Celebrate with a drink on Boxing Day at the Shakespeare\u2019s Head Wetherspoon, close to Holborn station \ud83c\udf84",
-  "category": "Social",
-  "lens": "Social",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-24",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "WC2B",
-  "image": "",
-  "_run": "2026-12-26"
- },
- {
   "title": "Zen Social at the National Gallery + Bar! \ud83c\udf89",
   "venue": "National Gallery",
   "url": "https://www.meetup.com/cityzenlondon/events/317433290/",
@@ -63,7 +19,7 @@
   "tag": "",
   "postcode": "WC2N",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Singles Social at the National Gallery + Bar! \ud83c\udf89",
@@ -85,7 +41,7 @@
   "tag": "",
   "postcode": "WC2N",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "London Philosophy Cafe \u2013 Christmas Special",
@@ -107,7 +63,29 @@
   "tag": "",
   "postcode": "SE1",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
+ },
+ {
+  "title": "Dinasimages Photowalk",
+  "venue": "London, United Kingdom",
+  "url": "https://luma.com/h8d9ccx4",
+  "source": "Luma",
+  "start_date": "2026-12-28",
+  "end_date": "2026-12-28",
+  "time": "1:30pm",
+  "description": "",
+  "category": "Tech",
+  "lens": "Tech",
+  "is_free": true,
+  "area": "London",
+  "first_seen": "2026-12-27",
+  "score": null,
+  "why": "",
+  "mixed": false,
+  "tag": "",
+  "postcode": "",
+  "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/kv/7fd202da-3b0d-46d3-a8bb-eb77012eb6d0.jpg",
+  "_run": "2026-12-27"
  },
  {
   "title": "National Gallery Picture Hunt",
@@ -129,7 +107,7 @@
   "tag": "",
   "postcode": "WC2N",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Conundrum Corner - Your Dilemmas Discussed..",
@@ -151,7 +129,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "evim [my home] by Ceyda Tanc Dance x Theatre Fideri Fidera",
@@ -173,7 +151,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Family Design Challenge, Winter Holiday",
@@ -195,7 +173,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Rendlesham",
@@ -217,7 +195,7 @@
   "tag": "",
   "postcode": "",
   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/xk/1997a24e-be51-4122-b3bb-f0129297cf35.jpg",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Debate & Social \ud83c\udf77 Words vs actions, compliments vs consistency... who wins?",
@@ -239,7 +217,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Skate Lates with Aperol Spritz - Soft Life Ski",
@@ -261,7 +239,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "The 90's Art and Fashion exhibition Buy your own ticket",
@@ -283,7 +261,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "A Cure For Brainrot bookclub 04 - Confucius & Bong Joon Ho",
@@ -305,7 +283,7 @@
   "tag": "",
   "postcode": "E1",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Theatre outing - Eurotrash",
@@ -327,7 +305,7 @@
   "tag": "",
   "postcode": "SE1",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "New Year's Eve at Somerset House",
@@ -349,7 +327,29 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
+ },
+ {
+  "title": "Year-End Celebration: Law, Property & AI - Networking Event in London, Holborn",
+  "venue": "Sycamore",
+  "url": "https://www.meetup.com/london-entrepreneur-startup-network-tech-business-ecommerce/events/317860237/",
+  "source": "Meetup",
+  "start_date": "2026-12-31",
+  "end_date": null,
+  "time": "6:30pm",
+  "description": "**Looking for a business networking event in London for property lawyers, solicitors, landlords, investors, developers and property professionals?** Join us in the **Holborn/Covent Garden area** for a quality networking ",
+  "category": "Tech",
+  "lens": "Tech",
+  "is_free": false,
+  "area": "London",
+  "first_seen": "2026-12-27",
+  "score": null,
+  "why": "",
+  "mixed": false,
+  "tag": "",
+  "postcode": "WC2B",
+  "image": "",
+  "_run": "2026-12-27"
  },
  {
   "title": "Rhythm Makers - Once a Month (Jan - April 2027)",
@@ -371,7 +371,29 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
+ },
+ {
+  "title": "Practical Philosophy Club (PPC) - London \ud83c\uddec\ud83c\udde7",
+  "venue": "In or around Holborn",
+  "url": "https://www.meetup.com/practical-philosophy-club-london-uk/events/317798084/",
+  "source": "Meetup",
+  "start_date": "2027-01-02",
+  "end_date": null,
+  "time": "2pm",
+  "description": "RSVP here: https://app.practicalphilosophy.club/chapters/818f58e5-8fb9-4275-9c71-36523ee30220 \ud83d\uddc2\ufe0f **CONTENTS** * Policies incl. RSVP, attendance, no-show & late policy removals. (Mandatory reading - see end) * What is Pra",
+  "category": "Politics & Ideas",
+  "lens": "Politics & Ideas",
+  "is_free": false,
+  "area": "London",
+  "first_seen": "2026-12-27",
+  "score": null,
+  "why": "",
+  "mixed": false,
+  "tag": "",
+  "postcode": "",
+  "image": "",
+  "_run": "2026-12-27"
  },
  {
   "title": "Gift Wrapping",
@@ -393,7 +415,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Tate Modern; Frida exhibition",
@@ -415,7 +437,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "See \u00a378 art exhibits at Tate Modern for FREE",
@@ -437,7 +459,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Social at the Guildhall Art Gallery",
@@ -459,7 +481,7 @@
   "tag": "",
   "postcode": "EC2V",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "\ud83c\udf89 Zen Social at the National Gallery + After Party! \ud83c\udf89",
@@ -481,7 +503,7 @@
   "tag": "",
   "postcode": "WC2N",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "\ud83c\udf89 Singles at the National Gallery + After Party! \ud83c\udf89",
@@ -503,7 +525,29 @@
   "tag": "",
   "postcode": "WC2N",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
+ },
+ {
+  "title": "The Grand Fajr Run",
+  "venue": "London Central Mosque & Islamic Cultural Centre (Regents Park Mosque)",
+  "url": "https://luma.com/1or9vs47",
+  "source": "Luma",
+  "start_date": "2027-01-03",
+  "end_date": "2027-01-03",
+  "time": "6:45am",
+  "description": "",
+  "category": "Tech",
+  "lens": "Tech",
+  "is_free": true,
+  "area": "London",
+  "first_seen": "2026-12-27",
+  "score": null,
+  "why": "",
+  "mixed": false,
+  "tag": "",
+  "postcode": "",
+  "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/t8/8308be0e-d414-4b00-9e9b-5d001265dc47.jpg",
+  "_run": "2026-12-27"
  },
  {
   "title": "Kant\u2019s Cave: Schopenhauer & Comte - Tom Rubens",
@@ -525,7 +569,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "London Philosophy Cafe",
@@ -547,7 +591,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Lunchtime Iyengar Yoga - Suitable for All",
@@ -569,7 +613,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Evening Iyengar Yoga - Suitable for All",
@@ -591,7 +635,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "PyData London - 113th Meetup",
@@ -613,29 +657,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
- },
- {
-  "title": "London Polyamory Monthly Meetup",
-  "venue": "The Sir John Oldcastle - JD Wetherspoon",
-  "url": "https://www.meetup.com/polylondon/events/317906632/",
-  "source": "Meetup",
-  "start_date": "2027-01-05",
-  "end_date": null,
-  "time": "6pm",
-  "description": "We are back to in person pub every month! At the Sir John Oldcastle Pub right by Farringdon station. Reachable by three tube lines, national rail and bus routes. First Tuesday of every month. PLEASE NOTE WE ARE NOT A SEX",
-  "category": "Tech",
-  "lens": "Tech",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-21",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "",
-  "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "TRD: London Startups Operator RunClub & Social",
@@ -657,7 +679,7 @@
   "tag": "",
   "postcode": "",
   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/yi/9ba8f13b-d5d5-4457-b6f3-65d0395cc55a.png",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "AI Breakfast Club: Can AI Help Cure Cancer?",
@@ -679,7 +701,29 @@
   "tag": "",
   "postcode": "",
   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/24/696f3057-c0a7-4fee-8329-0e2d5a316d98.png",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
+ },
+ {
+  "title": "Discover the new London Museum",
+  "venue": "London Museum",
+  "url": "https://www.meetup.com/london-arts-gardens/events/317965933/",
+  "source": "Meetup",
+  "start_date": "2027-01-06",
+  "end_date": null,
+  "time": "1pm",
+  "description": "***Join us at the London Museum in Smithfield on 6 January 2027*** Come along to explore the new museum at its new location in Smithfield\u2019s historic market. **EEVENT DETAILS** **Meet at 13.00** in front of the Temperance",
+  "category": "Art & Design",
+  "lens": "Talks",
+  "is_free": false,
+  "area": "London",
+  "first_seen": "2026-12-27",
+  "score": null,
+  "why": "",
+  "mixed": false,
+  "tag": "",
+  "postcode": "EC1A",
+  "image": "",
+  "_run": "2026-12-27"
  },
  {
   "title": "How to Take Control of Your Future",
@@ -701,7 +745,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Art Club",
@@ -723,7 +767,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Museum of Curiosities",
@@ -745,7 +789,7 @@
   "tag": "",
   "postcode": "",
   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/lr/09177044-678e-4ac2-bd2c-5d1d6b131093.png",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Philosophy Session/discussion, open for all!",
@@ -767,7 +811,7 @@
   "tag": "",
   "postcode": "E11",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Female Founders Raise 2027",
@@ -789,7 +833,7 @@
   "tag": "",
   "postcode": "",
   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/na/9f0ba89a-a009-4c97-a0d4-ec0642d4b8f2.png",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Skate Lates with Aperol Spritz - OLUWA",
@@ -811,7 +855,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Swing Den",
@@ -833,7 +877,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "The Protein Myth \u2013 The Real Science of What We Need",
@@ -855,7 +899,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "\ud83c\udf89 Friday Night Zen Social at the National Gallery + After Party! \ud83c\udf89",
@@ -877,7 +921,7 @@
   "tag": "",
   "postcode": "WC2N",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Maraoke: A party! With karaoke! And video game jokes???",
@@ -899,7 +943,7 @@
   "tag": "",
   "postcode": "",
   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/s4/1fc128dd-0d93-4c31-bbee-fc1f85a2a9d4.jpg",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Rare Grind",
@@ -921,7 +965,7 @@
   "tag": "",
   "postcode": "",
   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/y5/3512df2d-bc8c-49ad-8673-05da1b7ad81d.png",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "First IT Job Preparation Bootcamp \u2014 CV, Interviews, AI & Real-World Project",
@@ -943,7 +987,7 @@
   "tag": "",
   "postcode": "SE17",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "\ud83e\uddf6Offline Women Do Crafts",
@@ -965,7 +1009,7 @@
   "tag": "",
   "postcode": "",
   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/3s/1947eced-085b-410d-be34-713539b10c03.jpg",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Philosophy in the Park 155 (in The Barbican)",
@@ -987,7 +1031,7 @@
   "tag": "",
   "postcode": "EC2Y",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Traditional Drawing Atelier at the V&A",
@@ -1009,7 +1053,7 @@
   "tag": "",
   "postcode": "SW7",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "A Brief History of Intelligence by Max S. Bennett",
@@ -1031,7 +1075,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "LMTO Sitz",
@@ -1053,7 +1097,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "a little room\u2026 with Ania Koscianska",
@@ -1075,7 +1119,7 @@
   "tag": "",
   "postcode": "",
   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/oy/b3812da1-baff-4597-ad7c-e70fcbf814ae.png",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Nature Blueprint \u2014 Cyanotype Taster Workshop",
@@ -1097,7 +1141,7 @@
   "tag": "",
   "postcode": "E14",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "How to Live With Each Other",
@@ -1119,7 +1163,7 @@
   "tag": "",
   "postcode": "WC1R 4RL",
   "image": "https://www.conwayhall.org.uk/wp-content/uploads/2026/12/How-to-Live-With-Each-Other-600x600.jpg",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "\ud83c\udf1eZen Social @ The Wallace Collection - museum GEM!\ud83c\udf1e",
@@ -1141,7 +1185,29 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
+ },
+ {
+  "title": "Let\u2019s Play presents COLOUR + DOODLE",
+  "venue": "Mason & Fifth, Westbourne Park",
+  "url": "https://luma.com/zunqpeaa",
+  "source": "Luma",
+  "start_date": "2027-01-10",
+  "end_date": "2027-01-10",
+  "time": "4pm",
+  "description": "",
+  "category": "Tech",
+  "lens": "Tech",
+  "is_free": true,
+  "area": "London",
+  "first_seen": "2026-12-27",
+  "score": null,
+  "why": "",
+  "mixed": false,
+  "tag": "",
+  "postcode": "",
+  "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/fo/722ba79c-0978-45f6-b574-2a78fab43cf3.png",
+  "_run": "2026-12-27"
  },
  {
   "title": "Coffee and Connection - Women on the RISE in business",
@@ -1163,7 +1229,7 @@
   "tag": "",
   "postcode": "WC1V",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "How To Recognize and Resist Toxic Power at Work",
@@ -1185,29 +1251,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
- },
- {
-  "title": "Intuitive Drawing \u2013 Art, Mindfulness & Creative Wellbeing in Fulham",
-  "venue": "Sands End Arts & Community Centre",
-  "url": "https://www.meetup.com/art-in-mind-art-wellbeing-in-fulham/events/317906217/",
-  "source": "Meetup",
-  "start_date": "2027-01-11",
-  "end_date": null,
-  "time": "6:30pm",
-  "description": "What happens when we stop trying to get things right and allow our hands to guide us? Join me for a gentle and playful evening of intuitive drawing at Sands End Arts & Community Centre. We'll begin with a short grounding",
-  "category": "Art & Design",
-  "lens": "Talks",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-24",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "SW6",
-  "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "The Romantic History of Copyright",
@@ -1229,7 +1273,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Architecture on Stage: Peter Apps",
@@ -1251,7 +1295,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "The Next Generation with Sarah Bool",
@@ -1273,7 +1317,7 @@
   "tag": "",
   "postcode": "",
   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/ry/41e4379d-b4a3-4411-bc5e-3f96103138a6.png",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Can AI eliminate the need for the mouse, keyboard and the touchscreen?",
@@ -1295,7 +1339,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "The Annotated Transformer",
@@ -1317,7 +1361,7 @@
   "tag": "",
   "postcode": "EC1V",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Mi\u0119dzy prawd\u0105 a fa\u0142szem - spotkanie klubu Polish Your Polish",
@@ -1339,7 +1383,29 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
+ },
+ {
+  "title": "On the Road - Jack Kerouac [In-person meeting]",
+  "venue": "Prince of Wales",
+  "url": "https://www.meetup.com/philosophical-fiction-book-club/events/317763575/",
+  "source": "Meetup",
+  "start_date": "2027-01-12",
+  "end_date": null,
+  "time": "7pm",
+  "description": "This meeting will be held in-person. An online meeting for the book will be held on Thursday. **This event is supported by The Royal Institute of Philosophy\u2019s [Local Partners Programme](https://royalinstitutephilosophy.o",
+  "category": "Politics & Ideas",
+  "lens": "Politics & Ideas",
+  "is_free": false,
+  "area": "London",
+  "first_seen": "2026-12-27",
+  "score": null,
+  "why": "",
+  "mixed": false,
+  "tag": "",
+  "postcode": "",
+  "image": "",
+  "_run": "2026-12-27"
  },
  {
   "title": "Can Weight-Loss Medicines Cure Obesity?",
@@ -1361,7 +1427,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Pam Kijoran",
@@ -1383,7 +1449,7 @@
   "tag": "",
   "postcode": "WC1R 4RL",
   "image": "https://www.conwayhall.org.uk/wp-content/uploads/2026/12/Pam-Kijoran-WEB-600x600.jpg",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "ALL PAID & BOOKED Renoir & Love Art Exhibition at National Gallery",
@@ -1405,7 +1471,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "\u26a1 Founders Meetup - January: Building your company brain, with Sapio Health",
@@ -1427,7 +1493,7 @@
   "tag": "",
   "postcode": "",
   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/v7/c62ba69c-b363-4d77-a9b9-ae109646f66b.png",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "The Inventions that Built Our World",
@@ -1449,7 +1515,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "AI Work Walks #4: What Should an AI Agent Never Do Without a Human?",
@@ -1471,7 +1537,7 @@
   "tag": "",
   "postcode": "SE1",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "January Demo Night with Geovation",
@@ -1493,7 +1559,7 @@
   "tag": "",
   "postcode": "",
   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/0k/7b4cd0f2-7a0d-4e8f-a79a-77a915ac3e60.png",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "AI & Cloud London (formerly Cloud Native London), January 2027",
@@ -1515,7 +1581,7 @@
   "tag": "",
   "postcode": "EC4M",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Journal Club: GPT-3",
@@ -1537,7 +1603,29 @@
   "tag": "",
   "postcode": "EC1V",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
+ },
+ {
+  "title": "A chat about now: The King",
+  "venue": "Old Street Tavern",
+  "url": "https://www.meetup.com/chatter/events/317608158/",
+  "source": "Meetup",
+  "start_date": "2027-01-13",
+  "end_date": null,
+  "time": "7:15pm",
+  "description": "Location provisional, but will be a Zone 1 Central London pub, and run 7.15-9pm with an optional social afterwards. Format will focus on group discussions with optional personal reviews and thoughts to the room. Topics w",
+  "category": "Tech",
+  "lens": "Tech",
+  "is_free": false,
+  "area": "London",
+  "first_seen": "2026-12-27",
+  "score": null,
+  "why": "",
+  "mixed": false,
+  "tag": "",
+  "postcode": "EC1V",
+  "image": "",
+  "_run": "2026-12-27"
  },
  {
   "title": "Terence Tao: The Magic of Mathematics",
@@ -1559,7 +1647,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "People's Emergency Briefing: Crouch End",
@@ -1581,7 +1669,7 @@
   "tag": "",
   "postcode": "",
   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/h8/8f8d9114-5764-45a1-9221-cbe0c2162838.jpg",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Can You Be Your Own Therapist?",
@@ -1603,29 +1691,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
- },
- {
-  "title": "Equator party",
-  "venue": "London, United Kingdom",
-  "url": "https://luma.com/k3igd4a1",
-  "source": "Luma",
-  "start_date": "2027-01-14",
-  "end_date": "2027-01-14",
-  "time": "6:30pm",
-  "description": "",
-  "category": "Social",
-  "lens": "Social",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-21",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "",
-  "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/4l/7601fb1d-e1ae-442b-93ac-9bc03e13b677.jpg",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Lovable Hackathon with LSE Generate And YFL",
@@ -1647,7 +1713,7 @@
   "tag": "",
   "postcode": "",
   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/03/19bbe9e2-5e93-4df5-82b8-c1aa9641e882.png",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Where Have We Got To With AI? A New Year Roundtable",
@@ -1669,7 +1735,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "ODSC AI Skills Accelerator | London",
@@ -1691,7 +1757,7 @@
   "tag": "",
   "postcode": "EC2A",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "START Student Breakfast with Earlybird VC",
@@ -1713,7 +1779,7 @@
   "tag": "",
   "postcode": "",
   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/h8/0c5d4e82-9a5a-40f4-9723-9e98798d6b4e.jpg",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Swing Live!",
@@ -1735,7 +1801,29 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
+ },
+ {
+  "title": "Women on the RISE - Networking Evening",
+  "venue": "Grill 88",
+  "url": "https://www.meetup.com/london-women-on-the-rise-meetup-group/events/310271536/",
+  "source": "Meetup",
+  "start_date": "2027-01-15",
+  "end_date": null,
+  "time": "6:15pm",
+  "description": "Join us to network and grab a drink or a meal. We will have a space dedicated for our group. Looking forward to seeing you! This months topic is Top AI hacks for productivity",
+  "category": "Tech",
+  "lens": "Tech",
+  "is_free": false,
+  "area": "London",
+  "first_seen": "2026-12-27",
+  "score": null,
+  "why": "",
+  "mixed": false,
+  "tag": "",
+  "postcode": "",
+  "image": "",
+  "_run": "2026-12-27"
  },
  {
   "title": "Tech Startups in the Pub, Shoreditch - Relaxed Networking",
@@ -1757,7 +1845,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Bloomsbury Philosophy Reading Circle: John Stuart Mill's On Liberty - Session 1",
@@ -1779,7 +1867,7 @@
   "tag": "",
   "postcode": "WC1V",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Pink Jukebox",
@@ -1801,7 +1889,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Social at Tate Britian on Millbank",
@@ -1823,7 +1911,7 @@
   "tag": "",
   "postcode": "SW1P",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "'Queen Elizabeth II: Her Life in Style' exhibition @ the Kings Art Gallery",
@@ -1845,7 +1933,7 @@
   "tag": "",
   "postcode": "SW1H",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "A New History of Our Future, with Peter Frankopan",
@@ -1867,7 +1955,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Why Good People Behave Badly At Work",
@@ -1889,29 +1977,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
- },
- {
-  "title": "Plato: 'Noble Lie' or 'Magnificent Myth'? - Philosophy Cafe",
-  "venue": "The Square Pig, Holborn",
-  "url": "https://www.meetup.com/the-philosophy-cafe-london/events/317772885/",
-  "source": "Meetup",
-  "start_date": "2027-01-18",
-  "end_date": null,
-  "time": "6:50pm",
-  "description": "In Plato's *Republic*, Socrates proposes a founding story for his ideal city: its citizens were born from the earth, and a god mixed gold, silver, bronze or iron into their souls, fitting each of them for their place in ",
-  "category": "Politics & Ideas",
-  "lens": "Politics & Ideas",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-11",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "WC1R",
-  "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Building with Magnets: The Mathematics of Repulsion and Attraction",
@@ -1933,7 +1999,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Citizen Artist",
@@ -1955,7 +2021,7 @@
   "tag": "",
   "postcode": "WC1R 4RL",
   "image": "https://www.conwayhall.org.uk/wp-content/uploads/2026/12/Citizen-Artist-1-V2-600x600.jpg",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "OpenUK London Meet-up January 2027",
@@ -1977,7 +2043,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Do Machines Make Music?",
@@ -1999,7 +2065,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Dance Fitness to K-pop",
@@ -2021,7 +2087,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Architecture on Stage: Onkruid",
@@ -2043,7 +2109,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "AWS User Group UK Meetup #82",
@@ -2065,29 +2131,7 @@
   "tag": "",
   "postcode": "N1",
   "image": "",
-  "_run": "2026-12-26"
- },
- {
-  "title": "OpenUK Rising Ambassadors Meetup in London - January 2027",
-  "venue": "Red Badger",
-  "url": "https://www.meetup.com/openuk/events/316662595/",
-  "source": "Meetup",
-  "start_date": "2027-01-20",
-  "end_date": null,
-  "time": "6pm",
-  "description": "**Register on [Luma](https://luma.com/risingambassadorsjan27) to attend this event.** This evening will bring together our [OpenUK Ambassadors](https://openuk.uk/ambassadors/?utm_source=luma), [Rising Ambassadors](https:",
-  "category": "Tech",
-  "lens": "Tech",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-25",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "EC1Y",
-  "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "How Geography Explains Our World, with Tim Marshall",
@@ -2109,7 +2153,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "From Christa Pike to Nidal Hasan: The Trump Regime and the American Death Penalty",
@@ -2131,7 +2175,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Pilates",
@@ -2153,7 +2197,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Pause and Reset: A Guided Wellbeing Session",
@@ -2175,7 +2219,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "The Revolutionary Neuroscience of Pregnancy and Motherhood",
@@ -2197,7 +2241,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Exhibition Tour | Sanl\u00e9 Sory: Colour Years",
@@ -2219,7 +2263,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Let's Talk About Britain on the World Stage! IN-PERSON session",
@@ -2241,7 +2285,7 @@
   "tag": "",
   "postcode": "WC2R",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Tasting the Collection",
@@ -2263,7 +2307,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Philosophy in the Park 156 (in The Barbican)",
@@ -2285,7 +2329,7 @@
   "tag": "",
   "postcode": "EC2Y",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Traditional Drawing Atelier at the V&A",
@@ -2307,7 +2351,7 @@
   "tag": "",
   "postcode": "SW7",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Relaxed\u00a0Opening of \u2018Audrey Amiss'\u00a0and \u2018Rudy Loewe' exhibitions",
@@ -2329,7 +2373,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "A is for Art at the London Art Fair 2027",
@@ -2351,7 +2395,7 @@
   "tag": "",
   "postcode": "N1",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "The Race Against the Most Destructive Force in Nature",
@@ -2373,7 +2417,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "TEiP ST PANCRAS \u2022 S4E1: CRIME | Thought Experiments in Public",
@@ -2395,7 +2439,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Terence Tao: The Magic of Mathematics",
@@ -2417,7 +2461,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "The Internet and the First Fight for Free Culture",
@@ -2439,7 +2483,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Total Barre",
@@ -2461,7 +2505,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "National Centre for Arts Education Launch Event",
@@ -2483,7 +2527,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Beirut 1983: The Origins of the Long War in the Middle East",
@@ -2505,7 +2549,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Reply & Google Cloud Techie Meetup (Q1 2027)",
@@ -2527,7 +2571,7 @@
   "tag": "",
   "postcode": "SW1W",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "JS Monthly London January Meetup #214",
@@ -2549,7 +2593,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "The Chaotic Solar System",
@@ -2571,7 +2615,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Mindful Pilates",
@@ -2593,7 +2637,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Gentle Restorative Yoga",
@@ -2615,7 +2659,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Film Screening | By the Way: A Journey with William Eggleston",
@@ -2637,7 +2681,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Course| Behind the Scenes: How The Photographers' Gallery works",
@@ -2659,7 +2703,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Dance of the Droplets: Earth\u2019s Freshwater Carousel and How It Is Changing",
@@ -2681,7 +2725,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Teachers\u2019 Session: Looking at & playing with photographs, together",
@@ -2703,7 +2747,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Ahmed Al Ahmed: The Bondi Beach Hero\u2019s Story of Bravery and Sacrifice",
@@ -2725,29 +2769,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
- },
- {
-  "title": "The Voice of Tech - London Java User Group",
-  "venue": "Civo Tech Junction",
-  "url": "https://www.meetup.com/a-jug-for-everyone/events/317911766/",
-  "source": "Meetup",
-  "start_date": "2027-01-28",
-  "end_date": null,
-  "time": "6:30pm",
-  "description": "**\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*** **Book your ticket at the [AJE Eventbrite event page](https://www.eventbrite.co.uk/e/the-voice-of-tech-",
-  "category": "Tech",
-  "lens": "Tech",
-  "is_free": false,
-  "area": "London",
-  "first_seen": "2026-12-22",
-  "score": null,
-  "why": "",
-  "mixed": false,
-  "tag": "",
-  "postcode": "EC2A",
-  "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Audio Description Tour: Cecilia Vicu\u00f1a",
@@ -2769,7 +2791,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "The Lost Music of Auschwitz",
@@ -2791,7 +2813,7 @@
   "tag": "",
   "postcode": "WC1R 4RL",
   "image": "https://www.conwayhall.org.uk/wp-content/uploads/2026/12/Lost-Music-of-Auschwitz-HERO-600x600.png",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "An Evening with the Centurian Archive",
@@ -2813,7 +2835,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Bishopsgate Ballroom",
@@ -2835,7 +2857,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "London Arts & Culture Networking | The Royal Society of Arts (RSA). FREE.",
@@ -2857,7 +2879,7 @@
   "tag": "",
   "postcode": "WC2N",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Free Friday Philosophy: Desire",
@@ -2879,7 +2901,7 @@
   "tag": "",
   "postcode": "WC1R",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "\ud835\udd07\ud835\udd22\ud835\udd30\ud835\udd26\ud835\udd2f\ud835\udd22 | \ud835\udd3d\ud835\udd63\ud835\udd56\ud835\udd56 \ud835\udd3d\ud835\udd63\ud835\udd5a\ud835\udd55\ud835\udd52\ud835\udd6a \u1d18\u029c\u026a\u029f\u1d0f\ua731\u1d0f\u1d18\u029c\u028f",
@@ -2901,7 +2923,7 @@
   "tag": "",
   "postcode": "WC1V",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "\u2018The Kissing Girls of Spitalfields\u2019: an LGBTQ+ History Tour of the East End",
@@ -2923,7 +2945,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Nature Blueprint \u2014 Cyanotype Taster Workshop",
@@ -2945,7 +2967,7 @@
   "tag": "",
   "postcode": "E14",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Listening session: Sounds of Sanl\u00e9 Sory with TrYb",
@@ -2967,12 +2989,12 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Young Barbican Events: irl sessions",
   "venue": "Barbican",
-  "url": "https://www.barbican.org.uk/whats-on/2027/event/young-barbican-events-irl-sessions",
+  "url": "https://www.barbican.org.uk/index%2ephp/whats-on/2027/event/young-barbican-events-irl-sessions",
   "source": "Barbican",
   "start_date": "2027-01-31",
   "end_date": null,
@@ -2982,14 +3004,14 @@
   "lens": "Talks",
   "is_free": false,
   "area": "Barbican",
-  "first_seen": "2026-12-19",
+  "first_seen": "2026-12-27",
   "score": null,
   "why": "",
   "mixed": false,
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "The Power of Questions",
@@ -3011,7 +3033,7 @@
   "tag": "",
   "postcode": "WC1R 4RL",
   "image": "https://www.conwayhall.org.uk/wp-content/uploads/2026/12/The-Power-of-Questions-600x600.jpg",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Empire At The Edge Of The World",
@@ -3033,7 +3055,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "The Big Bet: Prediction Markets and the Future of Democracy",
@@ -3055,7 +3077,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "AI as Muse? Creativity, Provocation and Human Ownership",
@@ -3077,7 +3099,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "The Infectious Mind: A History of Social Contagion",
@@ -3099,7 +3121,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "One Gay Man's Accidental Creation of the Modern Tattoo Industry",
@@ -3121,7 +3143,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Ark: A Visual Treasure of Earth\u2019s Living Wonders",
@@ -3143,7 +3165,7 @@
   "tag": "",
   "postcode": "WC1R 4RL",
   "image": "https://www.conwayhall.org.uk/wp-content/uploads/2026/12/Ark-Landscape-600x487.png",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Philosophy in the Park 157 (in The Barbican)",
@@ -3165,7 +3187,7 @@
   "tag": "",
   "postcode": "EC2Y",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Uncovering LGBTQ+ Literature: History, Context, and Forgotten Gems",
@@ -3187,7 +3209,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Nature Blueprint \u2014 Cyanotype Taster Workshop",
@@ -3209,7 +3231,7 @@
   "tag": "",
   "postcode": "E14",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "The Queer Thing About Sin",
@@ -3231,7 +3253,7 @@
   "tag": "",
   "postcode": "WC1R 4RL",
   "image": "https://www.conwayhall.org.uk/wp-content/uploads/2026/12/The-Queer-Thing-About-Sin-600x600.jpeg",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "The Havana Syndrome: Is the US Government Hiding the Truth?",
@@ -3253,7 +3275,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "The Great Green Mirage",
@@ -3275,7 +3297,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Archive Tour \u2013 LGBTQIA+ Collections",
@@ -3297,7 +3319,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Brain Worms 130 / Breakfast of Champions by Kurt Vonnegut",
@@ -3319,7 +3341,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Big Little Lives: Recovering the Histories of Everyone Else",
@@ -3341,7 +3363,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Meetup #19",
@@ -3363,7 +3385,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "The Dark Ages: A New History for Our Times",
@@ -3385,7 +3407,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "ENCORE",
@@ -3407,7 +3429,7 @@
   "tag": "",
   "postcode": "WC1R 4RL",
   "image": "https://www.conwayhall.org.uk/wp-content/uploads/2026/12/SPEAKERS-WEB-2-600x600.png",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Simon Sebag Montefiore \u2013 The Making of the Modern Middle East",
@@ -3429,7 +3451,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "The Story of the Bayeux Tapestry: Unravelling the Norman Conquest",
@@ -3451,7 +3473,7 @@
   "tag": "ideas",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Roaring Girls and Mollies",
@@ -3473,7 +3495,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Constella Philharmonic",
@@ -3495,7 +3517,7 @@
   "tag": "",
   "postcode": "WC1R 4RL",
   "image": "https://www.conwayhall.org.uk/wp-content/uploads/2026/12/Constella-Philharmonic-c-Tim-Lutton-600x600.png",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Kink In The Archive IV",
@@ -3517,7 +3539,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Andy Wilman, co-creator of TOP GEAR and THE GRAND TOUR",
@@ -3539,7 +3561,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Sir Martin Rees: Secrets of the Cosmos",
@@ -3561,7 +3583,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "How Four Industries Are Making Us Sick and How We Can Reclaim Control",
@@ -3583,7 +3605,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Journalism as a Public Good",
@@ -3605,7 +3627,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Lunchtime Iyengar Yoga - Suitable for All",
@@ -3627,7 +3649,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Count Binface: Make Earth Great Again",
@@ -3649,7 +3671,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Geoffrey Hinton & Yuval Noah Harari",
@@ -3671,7 +3693,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Who Benefits from the War on Drugs?",
@@ -3693,7 +3715,7 @@
   "tag": "",
   "postcode": "WC1R 4RL",
   "image": "https://www.conwayhall.org.uk/wp-content/uploads/2026/12/Who-Benefits-from-the-War-on-Drugs-600x600.jpg",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "AWS AI In Practice #9",
@@ -3715,7 +3737,7 @@
   "tag": "",
   "postcode": "N1",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Language Revitalisation and the (In)Visibility of Indigenous Languages",
@@ -3737,7 +3759,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "The Strange Death of the Sicilian Mafia",
@@ -3759,7 +3781,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "AI Builders London - AI Software Factory Edition",
@@ -3781,7 +3803,7 @@
   "tag": "",
   "postcode": "EC2A",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Nazanin Zaghari-Ratcliffe: On Freedom",
@@ -3803,7 +3825,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Haunted London: Ghosts, Murder, Magic and the Highgate Vampire",
@@ -3825,7 +3847,7 @@
   "tag": "",
   "postcode": "WC1R 4RL",
   "image": "https://www.conwayhall.org.uk/wp-content/uploads/2026/12/HauntedKew-c-Jonathan-S-Farley-600x600.png",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "An Audience with Alan Titchmarsh",
@@ -3847,7 +3869,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Mo Gawdat: A Human\u2019s Guide to Living in the World of AI",
@@ -3869,7 +3891,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "How Urgently Do We Need New Antibiotics?",
@@ -3891,7 +3913,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "AI-Powered Education Meetup - Tuesday 23rd February",
@@ -3913,7 +3935,7 @@
   "tag": "",
   "postcode": "N1",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "An Evening With Dr Orna Guralnik",
@@ -3935,7 +3957,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Data, AI & Security Summit UK (Free Tickets)",
@@ -3957,7 +3979,7 @@
   "tag": "",
   "postcode": "EC2V",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Madeleine Brown",
@@ -3979,7 +4001,7 @@
   "tag": "",
   "postcode": "WC1R 4RL",
   "image": "https://www.conwayhall.org.uk/wp-content/uploads/2026/12/Madeleine-Brown-WEB-600x600.jpg",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "How does Cinema Help Us Deal with Loss?",
@@ -4001,7 +4023,7 @@
   "tag": "",
   "postcode": "WC1R 4RL",
   "image": "https://www.conwayhall.org.uk/wp-content/uploads/2026/12/picnic_4-600x600.jpg",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "The Future as a Political Idea",
@@ -4023,7 +4045,7 @@
   "tag": "",
   "postcode": "WC1R 4RL",
   "image": "https://www.conwayhall.org.uk/wp-content/uploads/2026/12/The-Future-as-a-Politicl-Idea-600x600.jpeg",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "How to Socialise with the Dead",
@@ -4045,7 +4067,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "The Prediction Revolution: AI and the Future of Science",
@@ -4067,7 +4089,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "AI as Companion? From Digital Pets to Simulated Empathy",
@@ -4089,7 +4111,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "The Making of Britain With Dan Snow",
@@ -4111,7 +4133,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "An Evening With Gis\u00e8le Pelicot: A Hymn to Life",
@@ -4133,7 +4155,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Cloudy, with a Chance of Orange Rain",
@@ -4155,7 +4177,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Energy, Energy, Everywhere: Tapping into Earth\u2019s Natural Energy Systems",
@@ -4177,7 +4199,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "'Tenderness and Rage' Workshops for Schools",
@@ -4199,7 +4221,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "The Ethical Gala 2027",
@@ -4221,7 +4243,7 @@
   "tag": "",
   "postcode": "WC1R 4RL",
   "image": "https://www.conwayhall.org.uk/wp-content/uploads/2026/12/20240905-SA908851-Enhanced-NR-600x600.jpg",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Richard Dawkins \u2013 42 Tales from Life",
@@ -4243,7 +4265,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Predators: How Nature\u2019s Killers Shape Life on Earth",
@@ -4265,7 +4287,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "A. C. Grayling on the Ideas that Shaped Our World",
@@ -4287,7 +4309,7 @@
   "tag": "",
   "postcode": "WC1R 4RL",
   "image": "https://www.conwayhall.org.uk/wp-content/uploads/2026/12/AC-Grayling-Conway-Hall-600x500.png",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "How We Can Protect Our Ocean",
@@ -4309,7 +4331,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "How to Agree to Disagree",
@@ -4331,7 +4353,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "A History of Black People and Alternative Music",
@@ -4353,7 +4375,7 @@
   "tag": "",
   "postcode": "WC1R 4RL",
   "image": "https://www.conwayhall.org.uk/wp-content/uploads/2026/07/A-History-of-Black-People-and-Alternative-Music-600x600.jpg",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Brother Tree Sound",
@@ -4375,7 +4397,7 @@
   "tag": "",
   "postcode": "WC1R 4RL",
   "image": "https://www.conwayhall.org.uk/wp-content/uploads/2026/12/Brother-Tree-Sound-WEB-600x600.jpg",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "What Does it Mean to be Watched?",
@@ -4397,7 +4419,7 @@
   "tag": "",
   "postcode": "WC1R 4RL",
   "image": "https://www.conwayhall.org.uk/wp-content/uploads/2026/12/Cache_Fotos.0016-600x600.jpg",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Conway Hall News Club",
@@ -4419,7 +4441,7 @@
   "tag": "",
   "postcode": "WC1R 4RL",
   "image": "https://www.conwayhall.org.uk/wp-content/uploads/2026/08/CH-News-Club-2-600x600.jpg",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Who Was Moncure Conway, and Why Does He Matter Now?",
@@ -4441,7 +4463,7 @@
   "tag": "",
   "postcode": "WC1R 4RL",
   "image": "https://www.conwayhall.org.uk/wp-content/uploads/2026/12/Who-Was-Moncure-600x600.jpg",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "Reclaiming the Life of the Mind in Our Age of Distraction",
@@ -4463,7 +4485,7 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  },
  {
   "title": "The Lost Art of People Watching",
@@ -4485,6 +4507,6 @@
   "tag": "",
   "postcode": "",
   "image": "",
-  "_run": "2026-12-26"
+  "_run": "2026-12-27"
  }
 ]
