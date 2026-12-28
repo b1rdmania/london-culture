@@ -1,5 +1,5 @@
 {
- "run": "2026-12-27",
+ "run": "2026-12-28",
  "sources": {
   "Barbican": 15,
   "Design Museum": 11,
@@ -13,9 +13,9 @@
   "Conway Hall": 31,
   "Gresham College": 20,
   "Bishopsgate Institute": 21,
-  "How To Academy": 45,
+  "How To Academy": "0 (kept 35)",
   "Luma": 20,
-  "Meetup": 78,
-  "Eventbrite": 0
+  "Meetup": 77,
+  "Eventbrite": "0 (kept 0)"
  }
 }
